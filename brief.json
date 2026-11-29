@@ -1,99 +1,107 @@
 {
-  "date": "2026-11-28",
-  "weekday": "周六",
-  "updated": "2026-11-28 07:55 伦敦时间",
-  "headline": "美股黑五收官，标普创19个月最佳单周；英央行警告云巨头AI相关敞口超4万亿美元；SAP拟裁员至少1万人；OPEC+会议与西班牙大选周日登场。",
+  "date": "2026-11-29",
+  "weekday": "周日",
+  "updated": "2026-11-29 07:55 伦敦时间",
+  "headline": "OPEC+今日开会定2027年产量，美国被曝施压伊拉克退出；美军在阿曼湾击瘫油轮，海湾冲突外溢；新报告：AI密集行业入门岗持续收缩。",
   "items": [
     {
       "tag": "投资",
-      "title": "黑五半日市：标普创19个月最佳单周",
-      "summary": "11月27日美股提前收盘，标普500涨1.60%至7,297.49点，纳指涨2.31%，道指涨1.18%至50,774.94点，AI和半导体股领涨，美光涨约7.6%，亚马逊借黑五开局数据涨近4%。Anthropic反弹约11%，重回83美元发行价上方；黄金期货大涨3.75%至3,668.50美元。",
-      "why": "一周前芯片股还在暴跌，本周就强力反弹：面试被问“最近市场”时，可以用这一周说明AI主题股的高波动和情绪驱动特征。",
-      "source": "The Motley Fool",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-s-and-p-500-posts-best-week-in-19-months-as-ai-stocks-rebound/"
-    },
-    {
-      "tag": "投资",
-      "title": "OPEC+周日开会，料维持配额至明年",
-      "summary": "OPEC+将于11月29日召开部长级会议，路透和彭博消息称成员国倾向把现行产量目标延续到2027年1月或一季度，现行产量水平12月31日到期。更大的分歧在2027年基准：独立评估认为伊拉克产能不足500万桶/日，巴格达坚称可达520万桶。布伦特10月30日曾近118美元，11月以来回落约两成，11月25日因胡塞武装称袭击拉斯坦努拉炼油厂单日涨3.5%至94.61美元。",
-      "why": "“地缘冲击推高油价、供给过剩压低油价”同时存在，可练习用供需框架讲清油价，大宗商品和能源咨询面试常考。",
-      "source": "Admirals",
-      "url": "https://admiralmarkets.com/analytics/traders-blog/opec-meeting-november-29-2026-preview"
-    },
-    {
-      "tag": "金融",
-      "title": "英央行：云巨头AI相关敞口超4万亿美元",
-      "summary": "英国央行11月26日发布《金融稳定报告》，估算Alphabet、亚马逊、微软、Meta、甲骨文和SpaceX的债务加上表外承诺（租赁、采购协议、担保等）合计略超4万亿美元。金融政策委员会称AI融资日益复杂、循环且不透明；超大云厂商今年发债有望超过3,050亿美元，约占全球投资级债券发行的8%。",
-      "why": "这是央行层面对“AI泡沫风险”的正式表态，面试银行、信用分析或风险岗位时可以直接引用，并说明合资公司和SPV为何让风险难以追踪。",
-      "source": "StockAnalysis（转述英国央行报告）",
-      "url": "https://stockanalysis.com/news/boe-financial-stability-report-ai-november-2026/"
-    },
-    {
-      "tag": "金融",
-      "title": "大行据报开始转让AI相关贷款",
-      "summary": "据Semafor报道，花旗和摩根大通正在推销AI相关贷款组合，以降低自身敞口；彭博称BBVA考虑转移约5亿欧元数据中心贷款的风险。与此同时，CoreWeave 2031年到期的无担保债券跌至约74美分，收益率约18%。",
-      "why": "银行“发放后转让”是理解信用周期的好例子：准备一段话解释银行为何在风险积聚时出售贷款，以及风险最终流向私募信贷和债券投资者。",
-      "source": "FourWeekMBA（汇总Semafor、彭博）",
-      "url": "https://fourweekmba.com/ai-daily-roundup-26-nov-2026-boe-4-trillion-ai-loans/"
-    },
-    {
-      "tag": "就业",
-      "title": "SAP考虑裁员至少1万人推进AI转型",
-      "summary": "彭博11月26日报道，SAP正考虑裁减至少1万个岗位，约占其11万多名员工的9%，产品开发、工程和销售受影响最大，最终人数仍需与员工代表谈判。SAP 2024年已裁员约1万人；公司未直接回应，只说会持续评估组织架构。",
-      "why": "企业软件巨头以AI为由第二次大裁员，说明“AI替代”已从初级岗位扩展到工程和销售；求职时宜突出能用AI提升产出、而非可被AI替代的能力。",
-      "source": "The Decoder（转述彭博）",
-      "url": "https://the-decoder.com/sap-plans-to-cut-at-least-10000-jobs-as-it-pivots-to-ai"
-    },
-    {
-      "tag": "经济",
-      "title": "下周看点：非农预期9万，欧元区通胀4%",
-      "summary": "12月4日美国公布11月非农，市场预期新增9万人（10月为16.5万），失业率持平于4.1%；12月1日欧元区公布11月通胀快报，10月HICP为4.0%，同日公布美国ISM制造业指数（预期55.2）。市场已完全定价美联储12月9日加息25个基点，理事沃勒还暗示可能加息50个基点。",
-      "why": "在加息周期中，“就业降温但通胀仍高”是滞胀式组合，练习用它解释为什么美联储仍可能加息，宏观类面试题常见。",
-      "source": "Newsquawk",
-      "url": "https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election"
+      "title": "OPEC+今日开会，美国被曝施压伊拉克",
+      "summary": "OPEC+部长级会议11月29日伦敦时间11:00以视频形式召开，需要为2027年1月1日起的产量和新配额作安排，目前没有任何年底之后的授权框架。路透11月27日援引多名消息人士称，特朗普政府曾推动委内瑞拉和伊拉克考虑退出OPEC；伊拉克则希望把2027年基准定在600万桶/日，远高于其约443万桶的现行配额。布伦特原油11月27日收于95.44美元，当日跌1.17%。",
+      "why": "继阿联酋5月退出后，若再有成员动摇，OPEC+的定价能力会被削弱：面试谈油价时，可以把“卡特尔凝聚力”和“地缘供给冲击”作为两个独立变量来分析。",
+      "source": "House of Saud（汇总路透、TASS等）",
+      "url": "https://houseofsaud.com/opec-2027-quotas-iran-war-baselines/"
     },
     {
       "tag": "国际",
-      "title": "西班牙周日提前大选，右翼联盟领先",
-      "summary": "首相桑切斯在住房立法接连受挫后宣布提前大选，投票于11月29日举行，议会350席，过半需176席。多数民调显示人民党与呼声党合计有望过半，首轮官方计票预计欧洲中部时间21:00左右公布。",
-      "why": "若欧元区第四大经济体政权更替，财政和移民政策都可能转向，可关注西班牙国债利差和银行股反应，作为欧洲政治风险的案例。",
-      "source": "Newsquawk",
-      "url": "https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election"
+      "title": "美军击瘫油轮，海湾冲突多点升级",
+      "summary": "美国中央司令部称，11月26日在阿曼湾用精确弹药使一艘从阿巴斯港出发的帕劳籍油轮失去动力，封锁以来已瘫痪6艘违规船只、引导158艘船改道。同日科威特遭无人机袭击，2名意大利技术人员死亡，科方召见伊朗大使，伊朗否认参与；11月28日沙特称拦截一枚飞向利雅得的胡塞巡航导弹。据Kpler，截至11月23日霍尔木兹海峡每周通行147艘次，11月初为217艘次。",
+      "why": "海峡通行量是油价、航运和保险定价的直接输入：做能源或大宗商品相关面试准备时，可以每周记录这一数据并对照布伦特走势。",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+    },
+    {
+      "tag": "国际",
+      "title": "泽连斯基预警俄方将发动大规模空袭",
+      "summary": "泽连斯基11月26日称，乌克兰情报显示俄罗斯正在完成对能源、物流和关键服务设施新一轮大规模打击的准备；此前一晚俄方使用弹道导弹和113架无人机袭击6个地区。他还表示，伊朗战争爆发后爱国者拦截弹供应紧张。意大利总理梅洛尼在布鲁塞尔欧盟峰会上警告战火不应扩大到地中海，起因是乌克兰海上无人机在利比亚港口袭击了一艘俄罗斯军舰。",
+      "why": "两场战争争夺同一批防空武器，说明欧洲国防开支和军工产能将长期吃紧，是分析欧洲防务股和财政压力时可用的论据。",
+      "source": "AP（经《华盛顿时报》）",
+      "url": "https://www.washingtontimes.com/news/2026/nov/26/volodymyr-zelenskyy-warns-imminent-major-russian-attack-ukraines/"
+    },
+    {
+      "tag": "投资",
+      "title": "感恩节周全球股市普涨，日债收益率回落",
+      "summary": "截至11月27日的一周，富时100指数涨3.41%，斯托克600涨2.91%，德国DAX涨2.57%；日经225涨4.03%，沪深300涨2.74%。日本10年期国债收益率从2.80%降至2.63%，日元走弱至约159.5兑1美元。美国中长期国债收益率回落，短端小幅上行。",
+      "why": "美国短端利率上行、长端回落意味着收益率曲线趋平，市场在押注加息后增长放缓：面试被问“曲线形态说明什么”时可以用这周举例。",
+      "source": "T. Rowe Price",
+      "url": "https://www.troweprice.com/personal-investing/resources/insights/global-markets-weekly-update.html"
+    },
+    {
+      "tag": "就业",
+      "title": "新报告：AI密集行业入门岗位持续收缩",
+      "summary": "Burning Glass Institute与RAISE US的报告显示，截至2026年6月的一年里，AI密集行业中接受三年以下经验的职位发布比2021–2026年均值低3%–8%。金融、保险、信息和专业服务业8月就业3,190万人，比按2005–2019年增速推算的水平少约150万；2023–2025年办公行政岗位减少78万个，而“AI辅助型”职业增加140万个。",
+      "why": "你瞄准的金融和咨询正是报告点名的行业：简历和面试中应突出“用AI放大产出”的经历（例如用Python或LLM自动化分析），而不是可被自动化的重复性工作。",
+      "source": "Superpower Daily（转述Semafor及报告原文）",
+      "url": "https://superpowerdaily.com/posts/entry-level-job-share-shrinks-in-ai-heavy-industries-new-report-finds"
+    },
+    {
+      "tag": "金融",
+      "title": "肯尼亚监管：AI代理付款前须人工批准",
+      "summary": "肯尼亚数据保护专员办公室发布2026年11月版AI指导说明，要求能够付款、转账、冻结账户或传递个人数据的AI代理，在执行这些操作前需取得有书面记录的人工批准。新版共56页，比7月草案的36页大幅扩充，新增AI代理、推荐算法和政府使用AI等章节，并列出12类可投诉情形。它属于指导意见而非新法律。",
+      "why": "“AI代理能否自主动用资金”正成为各国监管焦点，银行合规、支付和咨询面试中可以引用这个新兴市场案例，对比英美的做法。",
+      "source": "PPC Land",
+      "url": "https://ppc.land/kenyas-privacy-regulator-says-ai-agents-need-human-approval-before-paying/"
     },
     {
       "tag": "AI",
-      "title": "芯片管制与反蒸馏拖慢中国大模型",
-      "summary": "据路透报道，智谱新一代旗舰模型进度落后，月之暗面预计若失去海外算力，大版本间隔可能从约6个月拉长到一年以上；OpenAI和Anthropic也在加强阻止模型蒸馏。另据彭博，华为预告了对标三星、SK海力士的新一代HBM内存芯片。",
-      "why": "中美AI竞争正从“谁的模型强”转向“谁有算力和数据”，适合在咨询或TMT面试中用作产业链和政策风险的分析案例。",
-      "source": "The Neuron（汇总路透、彭博）",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-27-2026/"
+      "title": "OpenAI反诉苹果窃取商业机密",
+      "summary": "据路透报道，OpenAI 11月27日在加州联邦法院提起反诉，指控苹果窃取商业机密，并阻挠硬件供应商与OpenAI合作开发设备。OpenAI称苹果重新聘回一名在OpenAI工作过六个月的员工，并称迄今已有400名员工从苹果跳槽到OpenAI。苹果否认指控，称反诉是在转移焦点；苹果7月曾率先起诉。",
+      "why": "AI竞争已从模型延伸到硬件和人才争夺，咨询或TMT面试谈“AI设备市场格局”时，这起诉讼是很好的切入点。",
+      "source": "路透（经Sam on AI简报）",
+      "url": "https://samonai.substack.com/p/ai-brief-november-28-2026"
+    },
+    {
+      "tag": "AI",
+      "title": "日本拟修订AI法，增设处罚条款",
+      "summary": "据时事通讯社报道，日本政府AI战略小组11月27日公布修订《AI法》的草案要点，拟加强国家监管权限并引入处罚。该法2025年5月颁布，此前被批评约束力弱。修订案要求先进AI服务提供商采取措施防范网络攻击，政府希望尽快定稿并提交国会。",
+      "why": "日本从“软性指引”转向“带罚则”，与欧盟AI法案形成呼应：准备AI监管类面试题时，可以把欧、日、美三种路径做成对比表。",
+      "source": "时事通讯社（经Nippon.com）",
+      "url": "https://www.nippon.com/en/articles/-/58131"
     },
     {
       "tag": "全球健康",
-      "title": "WHO更新埃博拉应对建议，病例破1.2万",
-      "summary": "WHO总干事11月25日在第三次突发事件委员会会议后发布更新的临时建议，确认刚果（金）本迪布焦型埃博拉疫情仍构成国际关注的突发公共卫生事件。截至11月24日已报告超过1.2万例、5,900例死亡，宣布紧急状态以来至少发生94起针对医疗设施的袭击。新建议强调加快疫苗和疗法试验、防止医院内传播、缩短确诊到治疗的时间，并对旅客进行定向筛查而非限制航班。",
-      "why": "可用这个案例说明安全局势、院感控制和研发速度如何共同决定疫情成本，Global Health Management面试谈“疫情应对优先级”时很实用。",
-      "source": "WHO",
-      "url": "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research"
-    }
-  ],
-  "action": "花1小时打开英国央行11月《金融稳定报告》的AI章节，画一张“AI融资链”示意图（云巨头发债→表外租赁和SPV→私募信贷→银行转让贷款），再写150字结论：风险集中在哪里、哪些信号值得盯（信用利差、CDS、债券价格）。这既是银行/信用/咨询面试的现成素材，也能练习把政策报告转成结构化观点。",
-  "watch": [
-    {
-      "date": "11/29",
-      "event": "OPEC+部长级会议（讨论2027年配额和产能基准）；西班牙提前大选，欧洲中部时间21:00左右出首轮计票"
+      "title": "英国启动SENTINEL-AI，监测NHS中的AI工具",
+      "summary": "由伯明翰大学医院托管的西米德兰兹安全数据环境将牵头全国项目SENTINEL-AI，持续检验NHS日常使用的AI工具是否安全、有效、公平，剑桥大学医院和格拉斯哥NHS为合作方。项目先从胸片AI入手，之后可能扩展到病理、视网膜和环境语音工具，采用联邦式设计、只共享汇总结果，首批结果预计2027年发布。政府今年6月已承诺投入2,000万英镑，在2029年前让英格兰所有NHS信托用上AI胸片工具。",
+      "why": "“上线后评估”是卫生技术评估的新方向，Global Health Management面试谈AI医疗时，可以强调部署后的真实世界监测与成本效益评估同样重要。",
+      "source": "Resultsense（转述Digital Health）",
+      "url": "https://www.resultsense.com/news/2026-11-26-west-midlands-sentinel-ai-nhs-monitoring/"
     },
     {
-      "date": "12/01",
-      "event": "欧元区11月通胀快报（10月为4.0%）；美国ISM制造业指数和英国、欧元区制造业PMI"
+      "tag": "全球健康",
+      "title": "WHO全球临床试验论坛扩至52个成员",
+      "summary": "WHO管理的全球临床试验论坛11月19–20日在日内瓦总部召开首次线下成员会议，网络目前有52个成员，其中包括4个WHO合作中心。会议围绕落实世卫大会WHA75.8号决议（加强临床试验），讨论了AI相关卫生研究的伦理与治理、试验注册平台和患者参与。WHO 11月27日发布了会议通报。",
+      "why": "临床试验能力建设直接关系到新药和疫苗在中低收入国家的可及性，可以结合近期埃博拉疫苗试验，作为全球健康治理的面试素材。",
+      "source": "WHO",
+      "url": "https://www.who.int/news/item/27-11-2026-global-clinical-trials-forum-strengthens-collaboration-to-advance-implementation-of-resolution-wha75.8"
+    }
+  ],
+  "action": "花1小时读Burning Glass与RAISE US报告的摘要，挑出与金融、咨询相关的2个数据，再写一段150字的“我为什么不会被AI替代”电梯陈述，配上一段你用Python或AI工具提升分析效率的具体经历。这段话可以直接用在求职信和面试“why you”问题上。",
+  "watch": [
+    {
+      "date": "12/03",
+      "event": "英伟达CEO黄仁勋出席美国参议院银行委员会听证"
     },
     {
       "date": "12/04",
-      "event": "美国11月非农就业报告，市场预期新增9万人、失业率4.1%"
+      "event": "美国11月非农就业报告，路透调查预期新增9万人（10月为16.5万）"
     },
     {
-      "date": "12/09",
-      "event": "美联储12月议息决议及经济预测，市场已完全定价加息25个基点"
+      "date": "12/10",
+      "event": "美国11月CPI公布（伦敦时间13:30）"
+    },
+    {
+      "date": "12/17",
+      "event": "英国央行（伦敦时间12:00）与欧洲央行同日公布利率决议"
     }
   ]
 }
