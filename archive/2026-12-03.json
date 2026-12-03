@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-03",
+  "weekday": "周四",
+  "updated": "2026-12-03 07:49 伦敦时间",
+  "headline": "巴菲特辞世，享年96岁；霍尔木兹海峡再有油轮遇袭，布伦特逾96美元；美国ADP就业不及预期，周五非农和下周美联储决议成焦点。",
+  "items": [
+    {
+      "tag": "投资",
+      "title": "巴菲特辞世，享年96岁",
+      "summary": "据美联社报道，伯克希尔·哈撒韦传奇投资人沃伦·巴菲特于12月1日（周二）去世，享年96岁。其子霍华德·巴菲特现任伯克希尔董事会主席，他表示父亲已于2026年9月卸任主席，公司“处于很好的掌控之中”。巴菲特生前已安排三名子女将其剩余伯克希尔股票全部捐出；2026年他已将逾1560亿美元指定给家族基金会，须在2034年前捐完。",
+      "why": "面试常问“你最欣赏的投资人/投资理念”：可以借此梳理价值投资、长期持有和伯克希尔的接班安排，并思考“关键人物风险”如何影响一家公司的估值。",
+      "source": "AP（经WRAL转载）",
+      "url": "https://www.wral.com/news/ap/92c6e-the-latest-berkshire-hathaways-warren-buffett-dies-at-age-96/"
+    },
+    {
+      "tag": "投资",
+      "title": "美股分化，金银大涨，美债收益率仍在5%上方",
+      "summary": "据Kitco收盘报道，12月2日道指涨0.63%至51,257.32点，标普500微跌0.04%至7,401.26点，纳斯达克跌0.45%，英伟达因其CEO国会作证遭批评承压。10年期美债收益率约5.06%；现货黄金涨54美元至约3,660美元，白银涨3.16%至44.40美元。欧洲股市普涨，富时100收涨1.39%。期货显示美联储12月8–9日加息25个基点的概率约91.5%。",
+      "why": "收益率在高位而黄金仍上涨，说明避险需求压过了利率因素：准备资管或交易类面试时，可以练习用“利率、美元、地缘风险”三个变量解释金价。",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-02/gold-gains-54-silver-jumps-over-3-despite-rising-yields-hawkish-fed"
+    },
+    {
+      "tag": "国际",
+      "title": "霍尔木兹海峡再有油轮遇袭，伊朗威胁报复",
+      "summary": "据CBS直播报道，英国海上贸易行动办公室称12月2日一艘LNG油轮在海峡航行时被不明物体击中，船员安全；伊朗革命卫队另称过去24小时有4艘“不合规”油轮触雷，但未获独立证实。伊朗武装部队总参谋长称，若炼油厂遭袭将摧毁地区石油码头。美国财政部表示，100天内已制裁282个与伊朗相关的目标。布伦特原油12月2日早盘升至96美元以上。",
+      "why": "海上航运风险直接推高油价和运费，这正是英国能源账单上涨和央行加息的源头：面试谈英国通胀时，可以把这条链条讲完整。",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+    },
+    {
+      "tag": "国际",
+      "title": "俄乌和谈：美特使首次向参议院闭门汇报",
+      "summary": "据Meduza报道，美国特使威特科夫和库什纳12月1日首次向参议院外交关系委员会闭门汇报俄乌和谈，时长近两小时，目标是实现停火。库什纳称在战后安全架构上取得“很大进展”，威特科夫则表示各方仍面临艰难抉择。民主党议员批评汇报来得太迟；民主党将于2027年1月3日起掌控参众两院。",
+      "why": "和谈进展会影响欧洲能源价格、国防股和欧元走势：关注国会权力变化，有助于判断2027年美国对乌政策和相关市场情绪。",
+      "source": "Meduza",
+      "url": "https://meduza.io/en/feature/2026/12/02/witkoff-and-kushner-brief-the-senate-on-russia-ukraine-peace-talks-for-the-first-time-draw-democratic-criticism"
+    },
+    {
+      "tag": "金融",
+      "title": "AI基础设施融资：私募信贷和投行深度入局",
+      "summary": "据Kill The AI汇总：FT报道OpenAI正艰难推进最多200亿美元、估值1.25万亿美元的融资，低于最初300亿美元、1.4万亿美元的目标，IPO已推迟到2027年上半年。CNBC报道，SpaceX通过特殊目的载体为约402亿美元的英伟达GPU租赁融资，属于Apollo和高盛牵头的440亿美元一揽子方案。CoreWeave正在银团发放43亿美元担保定期贷款，其2031年到期无担保债券收益率约16.6%。",
+      "why": "AI算力正在变成一种“资产类别”，靠SPV、租赁和私募信贷融资：投行、私募信贷或评级岗位面试时，这是讲“结构化融资与风险定价”的新鲜案例。",
+      "source": "Kill The AI（汇总FT、CNBC）",
+      "url": "https://killtheai.com/news/top-10-ai-news-today-december-2-2026/"
+    },
+    {
+      "tag": "AI",
+      "title": "亚马逊发布首个自研开放权重大模型Ergo",
+      "summary": "亚马逊推出首个内部研发的开放权重模型Ergo，参数规模1.1万亿，采用混合专家架构，每次约激活550亿参数，可在Trainium3上运行或自行部署。在Amazon Bedrock上的输出速度超过每秒400个token，定价为每百万输入token 1美元、输出3美元。同日AWS还宣布，Claude可通过AWS AI Factories在客户自有数据中心内运行。",
+      "why": "开放权重模型加本地部署，正是银行、医院等强监管机构最在意的数据合规方案：可以用它来回答“金融机构如何安全地用大模型”这类问题。",
+      "source": "The Neuron",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026/"
+    },
+    {
+      "tag": "AI",
+      "title": "英国AI安全研究所致信首相，黄仁勋国会作证",
+      "summary": "据Kill The AI汇总，英国AI安全研究所11月29日致信首相，警告AI辅助研究很可能在2027年大幅加速AI进步，相关自愿标准草案将在未来几周发布；测试显示GPT-6.2 Astra在审查另一模型的操作记录时漏掉了19%的已知违规。英伟达CEO黄仁勋已在众议院闭门接受超过11小时问询，涉及先进芯片被转运至中国的指控，预计12月3日在参议院银行委员会公开作证。",
+      "why": "英国AI监管走向会直接影响伦敦金融和咨询机构的AI合规工作：关注即将发布的标准草案，面试时可展示你对“AI治理”岗位需求的理解。",
+      "source": "Kill The AI",
+      "url": "https://killtheai.com/news/top-10-ai-news-today-december-2-2026/"
+    },
+    {
+      "tag": "就业",
+      "title": "美国11月ADP新增7.6万，略低于预期",
+      "summary": "据Kitco报道，美国11月ADP私营部门就业新增7.6万人，预期约8万；10月数据由8.6万下修至6.7万。分行业看，教育和医疗新增4万，金融活动新增1.3万，制造业减少5000。10月职位空缺约774万，高于9月；11月ISM制造业指数为55.4，其中价格分项从75.2降至70.2。11月非农就业报告将于12月4日公布。",
+      "why": "招聘放缓但医疗类岗位仍在增长，和你的全球健康背景契合：可以留意医疗行业的分析、运营和政策岗位，作为金融之外的备选方向。",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-02/gold-rallies-toward-3700-silver-surges-us-private-hiring-remains-subdued"
+    },
+    {
+      "tag": "全球健康",
+      "title": "Coefficient Giving承诺35亿美元，主攻疟疾",
+      "summary": "据《慈善纪事报》报道，慈善机构Coefficient Giving宣布在2027–2028年向长期合作伙伴GiveWell提供35亿美元，其中20亿美元用于未来两年的疟疾预防和治疗，15亿美元用于GiveWell 2027年的核心资助。该机构今年8月已将2026年承诺从1.75亿美元提高到10亿美元。GiveWell另宣布向全球基金拨款5500万美元，用于疟疾影响加速计划。",
+      "why": "在政府援助收缩时，大型慈善资金正在补位：这是卫生经济学里“成本效益分析驱动资金分配”的典型案例，可作为全球健康管理面试素材。",
+      "source": "The Chronicle of Philanthropy",
+      "url": "https://www.philanthropy.com/news/coefficient-pledges-3-5-billion-most-of-it-to-fight-malaria/"
+    },
+    {
+      "tag": "全球健康",
+      "title": "NICE推荐NHS使用AI心脏风险评估工具",
+      "summary": "牛津大学衍生公司Caristo的AI工具CaRi-Heart获英格兰NHS批准，新的NICE指南建议对因胸痛接受心脏CT检查的合格患者使用。该工具通过分析冠状动脉周围脂肪的炎症信号，可提前最多十年评估心脏病发作风险。针对阻塞性冠心病患者，还将在未来三年继续收集证据。",
+      "why": "这是英国“AI医疗如何通过NICE卫生技术评估进入NHS”的现成案例：研究它的评估逻辑，可直接用于医疗咨询或卫生经济学岗位的面试和案例分析。",
+      "source": "The Neuron",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026/"
+    }
+  ],
+  "action": "用60–90分钟画一张“AI算力融资链”图：从OpenAI股权融资、SpaceX的GPU租赁SPV（Apollo与高盛牵头）到CoreWeave的担保贷款和16.6%的债券收益率，标出资金方、抵押物和主要风险，再写三句话说明10年期美债收益率在5%以上时这条链为什么更脆弱。最后准备一段60秒的面试回答：“AI热潮对私募信贷意味着什么？”",
+  "watch": [
+    {
+      "date": "12/04",
+      "event": "美国11月非农就业报告（美东时间8:30）"
+    },
+    {
+      "date": "12/09",
+      "event": "美联储公布12月利率决议（12月8–9日会议），市场预期加息25个基点"
+    },
+    {
+      "date": "12/10",
+      "event": "美国11月CPI数据公布"
+    },
+    {
+      "date": "12/17",
+      "event": "英国央行与欧洲央行同日公布利率决议"
+    }
+  ]
+}
