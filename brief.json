@@ -1,107 +1,107 @@
 {
-  "date": "2026-12-05",
-  "weekday": "周六",
-  "updated": "2026-12-05 07:49",
-  "headline": "美国11月非农意外减少6000人；OpenAI收入据报低于目标，英伟达、甲骨文重挫；英企通胀预期升至3.7%，英央行加息压力仍在。",
+  "date": "2026-12-06",
+  "weekday": "周日",
+  "updated": "2026-12-06 07:50",
+  "headline": "美联储周三料加息25基点、英央行12月加息概率约八成；AI威胁现有加密，各国监管催银行提速迁移；欧美乌联合喊话俄方尽快定和谈日期。",
   "items": [
     {
-      "tag": "就业",
-      "title": "美国11月非农减少6000人，失业率4.0%",
-      "summary": "美国劳工统计局数据显示，11月非农就业减少6000个，远低于约8万的预期；9、10月合计下修7.8万。失业率由4.1%降至4.0%，但时薪同比仅涨3.0%，为疫情以来最慢，平均失业时长升至27.4周；金融服务业减少5000个岗位。",
-      "why": "招聘放缓、失业时间拉长意味着求职周期要按更长来规划；面试被问美国经济时，可用“就业停滞但通胀未退、美联储仍可能加息”这一矛盾来展开。",
-      "source": "Zillow Research（引用BLS数据）",
-      "url": "https://www.zillow.com/research/november-2026-jobs-report/"
-    },
-    {
-      "tag": "投资",
-      "title": "英伟达跌7.8%，芯片股带崩纳指",
-      "summary": "周五有报道称英伟达可能无法按时提交季度10-Q报告，叠加OpenAI收入不及内部目标的消息，英伟达收跌7.81%至138.81美元，AMD、博通均跌约8%。标普500跌1.47%至7297点，纳指跌2.37%；10年期美债收益率5.02%，金价涨1.3%至每盎司3820美元。",
-      "why": "这是理解“AI交易”集中度风险的现成案例：少数龙头的单一消息就能拖动大盘，面试谈市场时可用来说明估值集中与利率5%环境下的脆弱性。",
-      "source": "The Motley Fool / Globicus",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/"
+      "tag": "金融",
+      "title": "AI威胁加密，银行迁移账单或达250亿美元",
+      "summary": "据FT（PYMNTS转述），欧洲、英国和美国监管机构正催促银行加快向后量子加密迁移，理由是前沿AI可能比量子计算机更早破解现有加密。BCG估算仓促迁移全行业要花250亿美元，有序推进约120亿；欧洲银行管理局调查显示85家欧盟银行中仅8%有可执行的迁移计划，英国PRA负责人Braddick也把这一风险与前沿AI挂钩。OpenAI和Anthropic 12月5日表示，将在2027年上半年前完成自身系统的后量子迁移。",
+      "why": "这是“AI风险传导到银行运营与监管”的最新案例，金融或咨询面试谈科技风险、监管合规时，可直接引用120亿 vs 250亿美元、8%这几个数字。",
+      "source": "PYMNTS（援引《金融时报》）",
+      "url": "https://www.pymnts.com/cybersecurity/2026/banks-face-up-to-25-billion-bill-as-ai-speeds-threat-to-encryption/"
     },
     {
       "tag": "AI",
-      "title": "OpenAI收入据报约500亿美元，低于目标两成",
-      "summary": "据《华尔街日报》报道，OpenAI 2026财年收入约500亿美元，比内部目标低约20%。重仓OpenAI订单的甲骨文周五大跌9.53%至97.43美元，自2023年以来首次跌破100美元；其6640亿美元积压订单中最多3000亿来自OpenAI，2031年到期债券收益率创新高、超过8.75%。",
-      "why": "AI资本开支与实际收入能否匹配是咨询和投行面试的热门题；甲骨文的股债双杀说明AI风险已从股市传导到信用市场，值得记住这几个数字。",
-      "source": "The Motley Fool（援引《华尔街日报》）",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-oracle-falls-after-report-openai-revenue-stalled-near-usd50-billion/"
+      "title": "Cognition融资超30亿美元，估值780亿",
+      "summary": "据路透（Investing.com刊发），AI编程助手Devin的开发商Cognition完成超30亿美元融资，估值780亿美元，计划拓展到软件维护和安全领域。同一周，F5宣布以约7亿美元收购AI智能体安全公司Zenity，Aikido Security以40亿美元估值完成3.7亿美元C轮。",
+      "why": "资金正从“通用大模型”向“AI编程+AI安全”等应用层集中，准备投行/咨询案例或行业研究时，可把这几笔交易作为AI应用层估值和并购逻辑的例子。",
+      "source": "Reuters / Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round-5065329"
     },
     {
       "tag": "AI",
-      "title": "Anthropic推迟下一代模型训练至明年1月",
-      "summary": "Anthropic CEO Dario Amodei表示，公司已将下一代模型的训练推迟到至少明年1月；OpenAI此前称已于9月暂停训练。两家公司都呼吁美国国会为前沿AI制定规则。",
-      "why": "头部实验室主动放慢节奏并要求监管，说明AI治理与政策正在成为真实的职业方向；做政策、咨询或健康科技相关求职时，这是谈“负责任AI”的最新素材。",
-      "source": "Faithful Intelligence（AI新闻汇总）",
-      "url": "https://aisdg.substack.com/p/ai-news-for-december-4-2026"
-    },
-    {
-      "tag": "AI",
-      "title": "英国首相提出前沿AI四原则，议会促立法",
-      "summary": "首相伯纳姆11月30日致信下院联络委员会，提出人类控制、透明、独立验证、AI向善四项原则，并将亲自主持新的内阁AI委员会。下院商业与贸易委员会报告指出英国AI监管存在十个缺口，建议下届会期推出AI安全法案并设立有执法权的监管机构；1.8亿英镑主权AI采购计划下一轮于12月7日开放。",
-      "why": "人在英国求职，英国AI监管走向直接影响咨询、金融合规和公共部门岗位需求；可把“AI安全法案”和监管缺口作为面试中谈英国政策环境的具体例子。",
-      "source": "TLT LLP（AI月度简报）",
-      "url": "https://www.tlt.com/insights-and-events/insight/tlts-ai-brief-december-2026"
+      "title": "迪奇利基金会发布AI十项原则",
+      "summary": "据美联社报道，英国迪奇利基金会12月4日在英王查尔斯三世召集、多家大型科技公司参加的会议上发布十项AI原则，重点是人类控制、安全与透明。这与英国政府近期推动的前沿AI监管讨论同步进行。",
+      "why": "英国正在密集形成AI治理共识，申请英国咨询、监管或健康科技岗位时，可把“人类控制、安全、透明”作为谈负责任AI的框架关键词。",
+      "source": "AP",
+      "url": "https://apnews.com/article/5f2f92509d12c167bd21d9f0964b2625"
     },
     {
       "tag": "经济",
-      "title": "英企一年期通胀预期升至3.7%",
-      "summary": "英央行决策者小组（DMP）最新调查覆盖逾2000名企业高管，企业对一年后通胀的预期升至3.7%，10月为3.3%。企业预计未来三个月基准利率平均4.2%，自身借贷成本将从6%升至6.5%；英央行11月已加息至4%，下一次决议在12月17日。",
-      "why": "通胀预期上行会加大英央行连续加息的可能，理解这一传导链（能源冲击→企业预期→利率）是英国金融和经济岗位面试的基本功。",
-      "source": "City AM",
-      "url": "https://www.cityam.com/inflation-expectations-spike-as-city-braces-for-more-interest-rate-hikes/"
+      "title": "市场押注英央行12月再加息至4.25%",
+      "summary": "根据英央行SONIA隔夜指数掉期曲线（12月3日价格），市场认为12月17日加息25基点至4.25%的概率约80%，并预计到2027年11月基准利率升至约4.93%。但英央行11月市场参与者调查（80位从业者）的中位数预期是12月维持4.00%不变，与市场定价明显分歧。副行长Breeden 12月2日表示再次加息“在考虑中但并非板上钉钉”。",
+      "why": "“市场定价 vs 经济学家预期”的分歧是面试常考的分析角度，可练习用OIS隐含概率解释利率预期，并说明对房贷、英镑和银行净息差的影响。",
+      "source": "Mortgage Compare（基于英央行数据）",
+      "url": "https://mortgage-compare.uk/bank-rate-expectations"
     },
     {
-      "tag": "国际",
-      "title": "伊朗称三艘油轮在霍尔木兹触雷",
-      "summary": "伊朗革命卫队周五称，周四夜间三艘油轮在霍尔木兹海峡触雷起火，但未公布船名，路透社无法独立核实。Kpler数据显示，截至12月1日的一周海峡通行量（不含伊朗货）约为每天900万桶，仅为战前的53%；但由于美国库存增加、IEA称供应自冲突以来首次超过需求，布伦特油价反而跌至约92美元，本周料跌超3%。",
-      "why": "“地缘风险上升但油价下跌”是很好的分析题：说明市场在权衡供应中断与需求疲软，面试谈大宗商品或通胀时可以用这组数据。",
-      "source": "The National",
-      "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/"
+      "tag": "投资",
+      "title": "美联储周三议息，加息25基点几成定局",
+      "summary": "路透报道，美联储将于12月8–9日开会，CME FedWatch显示市场几乎确定加息25基点至4.00%–4.25%，期货隐含2027年还有约两次加息。截至周四收盘，标普500比10月6日纪录高点低5%、年内涨8%；10年期美债收益率周五收于约5.02%。同周还有12月10日的11月CPI，以及博通、Adobe（9日盘后）和好市多（10日）财报。",
+      "why": "加息、CPI和AI龙头财报集中在同一周，是观察“利率+AI估值”双重压力的好窗口；面试谈市场时可用“高利率下的AI估值敏感性”来组织观点。",
+      "source": "Reuters（WKZO转载）",
+      "url": "https://wkzo.com/2026/12/04/fed-interest-rate-outlook-set-to-test-us-stock-markets-rebound/"
     },
     {
-      "tag": "国际",
-      "title": "泄露通话风波：俄方借机排斥欧洲参与和谈",
-      "summary": "美国智库ISW报告称，克里姆林宫发言人佩斯科夫表示，马克龙与英国首相伯纳姆的通话记录泄露后，欧洲参与乌克兰和谈“难以自圆其说”；拉夫罗夫也质疑是否还应与欧洲谈判。俄外交部12月4日召见英、法驻俄大使。同日乌方称过去10个月在奥列克桑德里夫卡方向收复约875平方公里。",
-      "why": "英国被直接卷入外交风波，关注欧洲在和谈中的角色有助于理解英镑、欧洲防务股和能源价格的政治风险。",
-      "source": "Institute for the Study of War（Critical Threats）",
-      "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-4-2026"
+      "tag": "投资",
+      "title": "比特币单周跌约24%，跌破5万美元",
+      "summary": "据市场周报统计，比特币周五收于约45,358美元，单周下跌约24%，周四跌破5万美元，周末交易在4.3万–4.4万美元附近，为2024年2月以来最低。《南华早报》报道称，AI可能削弱现有加密的担忧已令数字资产市值蒸发约2000亿美元；同期美元指数周涨约0.9%至104.9。",
+      "why": "加密资产的安全性建立在密码学之上，这轮下跌把“AI安全风险”直接变成了价格冲击，可作为理解风险资产估值和尾部风险的案例（仅陈述事实，不构成投资建议）。",
+      "source": "MarketIntelLabs 周报",
+      "url": "https://marketintellabs.com/research/wall-street-week-in-review-bitcoin-52-week-low-december-fed-hike"
+    },
+    {
+      "tag": "就业",
+      "title": "英国毕业生岗位企稳，但AI海投推高竞争",
+      "summary": "英国毕业生雇主协会（ISE）数据显示，会员企业2025/26年毕业生招聘增长4%，但剔除极端值后仅增0.8%，中位企业为零增长；每个岗位平均141份申请，伦敦达172份。ISE指出，能“一键投递多个岗位”的AI工具正推高竞争，62%的雇主发现毕业生转投中学毕业生岗位。ONS数据显示7–9月16–24岁失业率为15.1%，下一次劳动力市场数据12月15日发布。",
+      "why": "海投在AI时代边际效用更低，求职策略应转向少而精：针对性定制申请、内推和人脉，并在申请材料中体现自己用AI做分析的实际能力。",
+      "source": "UniSorted（汇总ISE、ONS数据）",
+      "url": "https://unisorted.co.uk/state-of-uk-graduate-jobs-2026/"
     },
     {
       "tag": "全球健康",
-      "title": "WHO：索马里霍乱激增，加沙脑膜炎病例翻两番",
-      "summary": "WHO警告，厄尔尼诺引发的洪灾使索马里上周急性水样腹泻和疑似霍乱病例超过2500例，三周内增长逾60%；因资金削减，自2025年以来已有多达400家医疗机构关闭。加沙自10月中旬以来疑似脑膜炎超过570例，是去年同期的四倍，其中70%为一岁以下婴儿。",
-      "why": "这是“援助资金削减→卫生系统能力下降→疫情放大”的直接案例，适合在Global Health Management面试中讨论卫生系统韧性与融资缺口。",
-      "source": "UN News",
-      "url": "https://news.un.org/en/audio/2026/12/1168935"
+      "title": "WHO：今年登革热约250万例，厄尔尼诺推高风险",
+      "summary": "WHO 12月3日发布的疾病暴发通报显示，2026年1–9月全球报告约250万例登革热，其中重症10,884例、死亡1,503例；基孔肯雅热来自38个国家和地区，共327,086例、98人死亡。WHO将全球虫媒病风险评为“中等”，疫情活跃地区为中到高，并提示当前厄尔尼诺是推动因素，不建议实施旅行或贸易限制。",
+      "why": "气候—传染病—卫生系统负担的链条是Global Health Management的核心议题，可用这组数据练习一道“如何为中低收入国家设计登革热防控投资优先级”的案例题。",
+      "source": "WHO",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631"
     },
     {
-      "tag": "金融",
-      "title": "加拿大五大行利润齐增，竞相押注AI智能体",
-      "summary": "加拿大五大银行第四财季利润均同比增长，CIBC季度股息提高近20%至每股1.27加元。RBC计划推出“智能体式”个人理财顾问，BMO已在信用卡服务中使用AI智能体，TD将AI用于客服和信贷审批；丰业银行CEO则称网络安全是头号风险。",
-      "why": "银行把AI从“提效工具”推向“面向客户的智能体”，面试时可以结合这些例子谈AI在零售银行中的应用以及随之而来的合规与网络风险。",
-      "source": "BNN Bloomberg（加通社）",
-      "url": "https://www.bnnbloomberg.ca/business/2026/12/03/cibc-touts-ai-investments-and-hikes-dividend-as-it-reports-higher-q4-profit/"
+      "tag": "全球健康",
+      "title": "全球基金联手GiveWell，疟疾资金先投5500万",
+      "summary": "全球基金与GiveWell宣布，首批近5500万美元将投向疟疾高负担的非洲国家，用于季节性疟疾化学预防、新一代蚊帐和诊疗，全球基金董事会预计12月中旬批准。双方合作的“疟疾影响加速器”计划在2027–2032年动员更多私人慈善资金；疟疾目前每天仍造成约1700人死亡，95%在非洲。另据安塔拉通讯社，印尼拟出资1000万美元，撬动全球基金2027–2029年1.97亿美元赠款。",
+      "why": "在官方援助收缩的背景下，“慈善资本+多边基金”和配套出资撬动赠款是卫生融资的新模式，面试谈全球健康筹资时很有说服力。",
+      "source": "The Global Fund",
+      "url": "https://www.theglobalfund.org/en/news/2026/2026-11-30-global-fund-givewell-join-forces-accelerate-progress-against-malaria-fast-tracking-usd55-million/"
+    },
+    {
+      "tag": "国际",
+      "title": "欧美乌发联合声明，催俄方敲定和谈日期",
+      "summary": "12月4日，欧盟、北约、E5（英法德意波）国家安全顾问和乌克兰谈判团队与美国特使威特科夫、库什纳及美军欧洲司令部司令格林克维奇举行协调会，随后发表联合声明，称各方已“充分协调、做好准备”与俄罗斯和谈。声明主张尽快启动乌、俄及美、欧特使级多边谈判，并把战后安全保障列为全面解决的必要条件，敦促俄方尽快同意谈判日期；目前尚未确定日期，上一轮美方斡旋的会谈是11月10–11日在阿布扎比举行。",
+      "why": "欧洲能否获得谈判席位直接影响英镑、欧洲防务股和能源价格的政治风险，关注后续是否定出日期，有助于理解地缘风险溢价的变化。",
+      "source": "Kyiv Independent",
+      "url": "https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/"
     }
   ],
-  "action": "花45分钟准备一个两分钟的面试回答：“AI是不是泡沫？”用今天三组数字支撑——OpenAI收入约500亿美元、低于目标20%；甲骨文6640亿美元积压订单中最多3000亿来自OpenAI、其债券收益率超8.75%；英伟达单日跌7.8%。按“结论—证据—风险—反方观点”写成要点并录音练习一遍。",
+  "action": "花1小时写一页咨询式备忘录：“银行应如何应对AI带来的加密风险？”用今天的数据——BCG估算有序迁移约120亿美元、仓促迁移250亿美元；仅8%的欧盟银行有可执行计划；监管期限为关键系统2031年、全面2035年——按“问题—影响—三步方案—风险”写成，可用作咨询或金融科技面试的谈资。",
   "watch": [
     {
       "date": "12/09",
-      "event": "美联储公布12月利率决议，市场普遍预期加息25个基点"
+      "event": "美联储利率决议（伦敦时间19:00），市场预期加息25基点；博通、Adobe同日盘后发财报"
     },
     {
-      "date": "12/11",
-      "event": "英国统计局公布10月月度GDP（伦敦时间7:00）"
+      "date": "12/10",
+      "event": "美国11月CPI（伦敦时间13:30）；好市多发布财报"
     },
     {
-      "date": "12/14",
-      "event": "甲骨文公布第二财季业绩，检验AI订单与融资压力"
+      "date": "12/15",
+      "event": "英国统计局发布最新劳动力市场数据（就业、失业、工资）"
     },
     {
       "date": "12/17",
-      "event": "英国央行利率决议；同日美商务部长卢特尼克出席参院作证"
+      "event": "英国央行利率决议（伦敦时间12:00），市场定价约八成概率加息至4.25%"
     }
   ]
 }
