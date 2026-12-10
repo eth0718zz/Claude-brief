@@ -1,95 +1,107 @@
 {
-  "date": "2026-12-09",
-  "weekday": "周三",
-  "updated": "2026-12-09 07:55",
-  "headline": "美联储今晚议息，料加息25基点；UBS押注英央行12月17日跟进；霍尔木兹多艘油轮触雷，AfD首次当选德国州长。",
+  "date": "2026-12-10",
+  "weekday": "周四",
+  "updated": "2026-12-10 07:54",
+  "headline": "美联储全票加息至4.00%–4.25%，点阵图指向明年再加两次；博通AI收入增245%；利雅得王国塔遇袭，13人受伤。",
   "items": [
     {
+      "tag": "经济",
+      "title": "美联储加息25基点，预示明年再加两次",
+      "summary": "美联储12月9日以12比0通过加息25个基点，联邦基金利率升至4.00%–4.25%，为今年第二次加息。点阵图中位数显示2027年底利率为4.6%，高于9月预测的4.1%；18位官员中有9位预计明年再加两次，8位预计加三次，1位预计降两次。官员们把2027年核心PCE通胀预测从2.5%上调到2.7%，失业率预测为4.2%。",
+      "why": "重点看“预测路径”而不只是“这次加了多少”：面试谈宏观时，可以用点阵图从4.1%升到4.6%说明什么叫鹰派加息，再接到12月17日英央行的决策。",
+      "source": "J.P. Morgan Wealth Management（Chase）",
+      "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points"
+    },
+    {
       "tag": "投资",
-      "title": "美股周二反弹，市场静候美联储加息",
-      "summary": "12月8日标普500涨0.48%至7257.08点，道指涨0.63%至50738.80点，纳指涨0.84%至24026.11点，罗素2000则跌0.32%，VIX回落至约21.7。网络安全股领涨，SailPoint上调利润指引后涨约11%，Okta涨约10%。期货市场约95%概率押注美联储今晚加息25基点至4.00%–4.25%，焦点在点阵图是否暗示还会继续加息。同日公布的美国三季度非农生产率增长4.9%，为2020年以来最快，劳动收入占比降至52.7%，创1947年有记录以来新低。",
-      "why": "“生产率大涨、劳动收入占比创新低”正是AI影响收入分配的宏观证据，可以作为经济学或咨询面试里谈AI与劳动力市场的数据支撑（仅陈述事实，不构成投资建议）。",
-      "source": "Vista Partners 每日市场综述",
-      "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+      "title": "美股收平，亚洲股市周四反弹",
+      "summary": "加息落地后，12月9日标普500基本收平，纳指涨0.2%。据路透报道，周四早盘MSCI亚太（除日本）指数涨1%，日经225涨1.8%，韩国KOSPI一度涨3.5%。布伦特原油约89.83美元，美国10年期国债收益率约4.96%，比特币约5万美元；期货市场对明年1月底再次加息的定价约为75%。",
+      "why": "鹰派加息后股市没有大跌，说明市场早已消化预期，可以用来练习解释“预期差”如何驱动资产价格（仅陈述事实，不构成投资建议）。",
+      "source": "Reuters（The Star转载）",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/10/asia-markets-stage-relief-rally-as-fed-hikes-nvidia-files-10-q"
     },
     {
-      "tag": "经济",
-      "title": "UBS改判英央行12月17日加息",
-      "summary": "据路透报道，UBS把英央行下一次加息的预测从2027年2月提前到12月17日的议息会议，幅度25个基点，并维持Bank Rate峰值4.25%的判断，认为风险偏向进一步收紧。LSEG数据显示市场对12月加息的定价概率约85.8%。UBS给出的理由包括美国CPI偏强和美联储鹰派表态、英国企业的工资和三年期通胀预期回升，以及如果不兑现加息预期可能损害货币政策委员会的公信力；它预计降息要到2027年四季度才开始。",
-      "why": "“外部因素比国内数据更能左右英央行”这一点很适合面试时展示对开放经济体货币政策的理解；也意味着按揭和企业融资成本在你求职期间可能继续走高。",
-      "source": "Reuters（Euronext转载）",
-      "url": "https://live.euronext.com/en/financial-news/ubs-sees-bank-england-raising-rates-december-market-pressure-builds"
+      "tag": "投资",
+      "title": "博通AI芯片收入大增245%，指引超预期",
+      "summary": "博通12月9日公布截至11月1日的第四财季业绩：收入354.4亿美元，同比增长97%，其中AI半导体收入223亿美元，增长245%。公司预计下一财季收入约387亿美元，其中AI半导体260亿美元，并授权最多200亿美元的股票回购。财报公布后，股价盘后上涨约3%–4%。",
+      "why": "AI半导体已占博通季度收入的约63%，可以拿这份财报练习拆分收入结构、比较指引与市场预期，这是投研和行研面试的基本功（不构成投资建议）。",
+      "source": "Broadcom 业绩公告（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
     },
     {
-      "tag": "经济",
-      "title": "英国11月零售增速为4月以来最弱",
-      "summary": "英国零售商协会（BRC）与KPMG的数据显示，11月零售销售额同比只增长0.6%，为4月以来最弱，其中食品增长2.6%，非食品下降1.1%。劳埃德银行数据显示，11月房价环比上涨0.2%，为6月以来首次上涨，均价297,055英镑，同比仍跌0.7%。同期英国10年期国债收益率约5.14%，Poundland已进入破产管理，约1.1万个岗位受影响。",
-      "why": "消费疲软和高利率并存是典型的“滞胀式”组合，分析零售、消费品或银行信贷风险的面试题时，可以用这组数据说明英国家庭的压力点。",
-      "source": "CPA 英国商业新闻（汇总BRC/KPMG、Lloyds）",
-      "url": "https://cpa.co.uk/uk-business-news-today-8-december-2026-economy-markets-insolvencies/"
+      "tag": "国际",
+      "title": "胡塞武装袭击利雅得王国塔，13人受伤",
+      "summary": "据美联社报道，胡塞武装12月9日凌晨袭击沙特首都利雅得的地标王国塔，至少13人受伤。这座302米高的大楼里有王国控股公司、多家金融和法律机构以及IMF的地区总部。袭击前数小时，胡塞发言人曾要求周边人员撤离；这是不到一周内利雅得第二座摩天楼遇袭，周日费萨利亚塔也被无人机击中。",
+      "why": "冲突已波及海湾的金融和商务中心，分析中东市场进入、主权基金投资或跨国公司选址时，需要把人员安全和保险成本纳入风险评估。",
+      "source": "AP（News4JAX转载）",
+      "url": "https://www.news4jax.com/news/world/2026/12/09/iran-backed-houthi-rebels-strike-skyscraper-in-saudi-capital-second-hit-in-less-than-a-week/"
+    },
+    {
+      "tag": "国际",
+      "title": "美国防法案拟收紧对华AI芯片出口",
+      "summary": "据路透12月8日报道，美国众议院最快本周表决一份4000多页的年度国防法案，其中包括加强国会对先进芯片出口的审查权、要求企业追踪芯片以打击走私，并推动盟友限制对华出售芯片制造设备。一位前拜登政府官员称，法案会在18个月内禁止向中国出口英伟达Blackwell芯片。法案还拟立法禁止中国汽车进入美国，至少到2042年。",
+      "why": "出口管制正从行政命令变成法律，企业更难等待政策转向；国际商务或咨询面试中，可以用它讨论跨国公司如何重组供应链和合规体系。",
+      "source": "Reuters（Yahoo Finance转载）",
+      "url": "https://finance.yahoo.com/news/us-house-set-consider-defense-032538327.html"
     },
     {
       "tag": "AI",
-      "title": "微软呼吁国会2027年上半年立AI安全法",
-      "summary": "微软总裁布拉德·史密斯12月8日发文，呼吁国会在2027年上半年以跨党派方式通过全面的AI安全立法，并提出政府应有权暂停或推迟被判定过于危险的前沿模型发布。据The Next Web等报道，方案还包括参照反洗钱制度要求云服务商做客户身份识别（KYC），以及72小时内上报安全事件；测试只针对最前沿模型，不涵盖开源和小模型，但没有指定监管机构或算力门槛。报道称特朗普政府目前反对加强AI监管。",
-      "why": "“借用金融业KYC和反洗钱框架来管AI”说明合规经验可以迁移到AI治理，金融背景的人申请AI政策、监管科技或风险咨询岗位时，这是很好的切入点。",
-      "source": "CASRAI（汇总Microsoft博客、The Next Web）",
-      "url": "https://casrai.org/news/microsoft-asks-congress-frontier-ai-safety-law-2027"
+      "title": "英国CMA调查Meta限制WhatsApp上的对手AI",
+      "summary": "英国竞争与市场管理局（CMA）12月9日依据《1998年竞争法》立案，调查Meta是否滥用市场支配地位，阻止第三方AI代理通过WhatsApp服务用户。Meta自己的AI代理Muse已于11月23日在英国上线，并在WhatsApp中占据显著入口。CMA表示倾向于尽快采取临时措施，要求Meta在调查期间恢复此前的接入条件；目前尚未认定其违法。",
+      "why": "AI竞争的焦点正从模型能力转向分发渠道，这是谈平台经济、市场支配地位和英国监管思路的好案例，适合咨询、竞争经济学和政策类岗位。",
+      "source": "GOV.UK（CMA）",
+      "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
     },
     {
       "tag": "金融",
-      "title": "Nubank创始人：AI代理将冲击美国大银行",
-      "summary": "据福布斯12月8日报道，Nubank创始人、OpenAI董事会成员David Vélez认为，AI代理会主动把客户存款从零利息的支票账户转到高息产品，从而加速瓦解传统银行。他援引的数据显示，传统银行占全球7.5万亿美元银行收入的约91%，美国约21%的存款（约4万亿美元）不付利息。另据The Information报道，摩根大通正在与AI公司洽谈，让客户的AI代理通过官方接口直接使用Chase卡付款。",
-      "why": "“AI代理让存款更具利率敏感性”会改变银行的负债成本和净息差，面试银行、金融科技或战略咨询岗位时，可以用它讲清楚AI如何影响银行的商业模式，而不只是降本增效。",
-      "source": "Forbes",
-      "url": "https://forbes.com/sites/jeffkauflin/2026/12/08/nubank-billionaire-and-open-ai-board-member-david-vlez-says-ai-will-displace-big-us-banks"
+      "title": "美国银行业初级岗位缩减，高级岗位仍在增加",
+      "summary": "DigitalToday 12月10日援引American Banker报道，只有13%的银行从业者表示，所在银行采用AI的主要方式是重新设计整体流程；花旗正推动约100项流程的改造。文中引用Revelio Labs的数据：美国银行业初级员工人数比2022年10月低4.7%，高级员工仍在增加；初级岗位招聘广告中约49%的工作内容可由AI辅助，高级岗位为43%。Revelio同时指出，这些趋势不能证明初级岗位减少是由AI造成的。",
+      "why": "申请银行岗位时，与其只写“会用AI工具”，不如准备一个你重新设计某个流程的例子；引用这组数据时记得区分“任务暴露度”和“岗位流失”。",
+      "source": "DigitalToday（援引American Banker、Revelio Labs）",
+      "url": "https://www.digitaltoday.co.kr/en/view/137507/ai-reshapes-future-of-finance-bank-job-landscape-shifts"
     },
     {
       "tag": "就业",
-      "title": "美国11月近2.1万人裁员归因于AI",
-      "summary": "Challenger, Gray & Christmas报告显示，美国雇主11月宣布裁员75,321人，环比增71%，为2022年以来裁员最多的11月。其中20,992人明确归因于AI，占28%，10月只有1,265人；今年以来AI相关裁员累计142,393人，比去年同期增加160%。Challenger称，这次AI裁员主要发生在科技行业以外，保险业11月裁员5,711人，创该行业单月纪录。",
-      "why": "AI裁员正从科技业扩散到保险、消费品等传统行业，申请金融服务的入门岗时，要准备好回答“这个岗位如何与AI协作、你能带来什么AI替代不了的价值”。",
-      "source": "CFO Dive",
-      "url": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/"
+      "title": "劳埃德将为5000名青少年提供工作体验",
+      "summary": "劳埃德银行集团12月8日宣布，将从2027年1月起为5000名14至16岁的青少年提供工作体验，内容涉及科技、数据、AI和数字金融；这些是体验名额，不是正式岗位。同一战略还包括到2030年提供约2000个学徒和毕业生机会，并计划累计支持60万名年轻人。",
+      "why": "真正与你相关的是到2030年约2000个学徒和毕业生机会；可以去劳埃德招聘页查看数据、AI和数字金融方向的毕业生项目，并把它的技能战略用作“为什么选择我们”的素材。",
+      "source": "Wisevoter（援引Birmingham Mail）",
+      "url": "https://wisevoter.com/world/uk/2026/12/08/lloyds-banking-group-recruit-5000-young-people"
     },
     {
-      "tag": "AI",
-      "title": "Anthropic随机试验：AI让研究者多开题不多发文",
-      "summary": "Anthropic 12月7日发布一项预注册的随机对照试验：400名社会科学研究者获得两个月免费Claude Code，与560名对照组比较，追踪6个月。实验组开启的实证项目多14%，但提交或发布的论文数量没有显著增加，模型评分也未发现论文质量差异。实验组更多地把AI用于数据清洗（34%对25%）、分析（42%对35%）和稳健性检验（39%对28%）。",
-      "why": "这是经济学和数据科学领域少见的AI生产率因果证据，可以直接作为面试中讨论“如何评估AI工具效果”的案例，也说明数据清洗和稳健性检验仍是你需要亲自掌握的核心技能。",
-      "source": "Anthropic Research",
-      "url": "https://www.anthropic.com/research/social-science-rct"
+      "tag": "经济",
+      "title": "NIESR：AI能否惠及英国取决于劳动力市场",
+      "summary": "Resultsense 12月9日解读了英国国家经济社会研究院（NIESR）的一篇讨论论文。论文用NiGEM宏观模型，假设AI使英国潜在产出在三年后永久提高1%；这是统一的比较基准，不是预测。基准情景下产出和实际工资都会上升；在劳动力市场受冲击的情景中，自然失业率会上升0.5个百分点，并在10年内逐步回落。",
+      "why": "这篇论文把“AI是替代还是补充劳动”变成了可以检验的模型参数（替代弹性），很适合Econ and Data Science背景的人在面试中展示结构化思考。",
+      "source": "Resultsense（解读NIESR第590号讨论论文）",
+      "url": "https://www.resultsense.com/insights/2026-12-09-niesr-ai-uk-macroeconomy-nigem/"
     },
     {
       "tag": "全球健康",
-      "title": "WHO：改善供水卫生自2000年来挽救380万人",
-      "summary": "WHO 12月8日发布报告《不安全饮用水、环境卫生和个人卫生造成的疾病负担：2000–2023年水平与趋势》，覆盖183个国家。报告估计，供水和卫生条件改善自2000年以来挽救了约380万人，仅2023年就有28.5万人；相关死亡人数在2000至2023年间几乎减半，但2023年仍有约120万人因此死亡，约一半发生在脆弱环境，五岁以下儿童占三分之一。WHO警告进展正在放缓。",
-      "why": "这份报告是卫生经济学“投入—健康产出”分析的现成素材，WHO此前估算气候韧性WASH每投入1美元可带来7–34美元收益，可用于练习成本效益分析的面试题。",
+      "title": "WHO：2025年疟疾死亡63.4万，资金仅够38%",
+      "summary": "WHO 12月9日发布《2026年世界疟疾报告》：2025年全球估计有2.87亿例疟疾、63.4万人死亡，其中五岁以下儿童占73%。当年可用资金为35.5亿美元，只满足需求的38%。确认或疑似出现青蒿素部分耐药的非洲国家从8个增至10个；美联社称，美国的出资从2024年的14.5亿美元降至12亿美元。",
+      "why": "资金缺口、耐药性和疫苗推广同时出现，是练习卫生资源配置和成本效益分析的现成案例，申请全球健康机构或卫生咨询岗位时可以直接引用。",
       "source": "World Health Organization",
-      "url": "https://www.who.int/news/item/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3.8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden"
-    },
-    {
-      "tag": "国际",
-      "title": "霍尔木兹多艘油轮触雷，卡塔尔LNG船起火",
-      "summary": "据路透援引伊朗革命卫队海军，至少三艘油轮在霍尔木兹海峡附近的“未经授权航道”触雷爆炸起火（各方报道数量不一），一艘卡塔尔LNG运输船周一晚被击中起火，卡塔尔称这是危险的升级。美国副总统万斯表示，美方尚未进入大规模作战阶段。同时美国财政部把8艘与伊朗相关的油轮移出制裁名单以便拆解，财长贝森特称伊朗月底前将失去全部石油收入。",
-      "why": "霍尔木兹风险直接影响油价、LNG价格和欧洲通胀预期，进而影响英央行决策；面试谈宏观或大宗商品时，可以把“地缘风险溢价 vs IEA预测供应过剩”作为分析框架。",
-      "source": "FDD Overnight Brief（汇总Reuters、Bloomberg、AFP）",
-      "url": "https://www.fdd.org/overnight-brief/december-8-2026/"
-    },
-    {
-      "tag": "国际",
-      "title": "AfD的西格蒙德当选萨安州州长",
-      "summary": "德国萨克森-安哈尔特州议会12月8日在第二轮投票中选举另类选择党（AfD）的乌尔里希·西格蒙德为州长，他在首轮投票中未获多数。这是AfD首次在德国执掌州政府。该党在9月州选举中得票43.8%，拿下39席，成为第一大党；其他主要政党此前均以“防火墙”原则拒绝与其合作，基民盟已启动开除一名出任该州政府国务秘书的党员的程序。",
-      "why": "欧洲右翼势力上升会影响欧盟财政、移民和对华贸易政策，分析欧洲政治风险或在跨国企业做市场进入研究时，这是必须纳入的背景变量。",
-      "source": "ZDFheute",
-      "url": "https://www.zdfheute.de/politik/deutschland/reaktionen-ministerpraesidentenwahl-sachsen-anhalt-afd-siegmund-liveblog-100.html"
+      "url": "https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows"
     }
   ],
-  "action": "今晚19:00（伦敦时间）美联储公布决议后，花60分钟准备一段2分钟的“市场点评”：①美联储决定和点阵图释放了什么信号；②对12月17日英央行会议（市场定价约85.8%加息）的影响；③对英镑、金边债收益率和英国银行股的传导。写成三段话并录音练一遍，专门用来回答金融或咨询面试中“最近关注了什么市场新闻”这一问。",
+  "action": "花60–90分钟做一页“AI与银行初级岗位”面试笔记：①用今天的数据写出现状（美国银行业初级员工比2022年10月少4.7%，招聘广告任务暴露度49%）；②写出为什么这不等于AI造成了岗位减少（加息周期等其他因素）；③选一个你做过的课程或实习流程，画出改造前后的步骤，标明哪些交给AI、哪些由你复核。最后压缩成90秒的英文回答并录音一遍。",
   "watch": [
-    { "date": "12/09", "event": "美联储利率决议（伦敦时间19:00），市场约95%概率押注加息25基点至4.00%–4.25%，并公布点阵图" },
-    { "date": "12/10", "event": "英伟达CEO黄仁勋出席美国众议院闭门听证" },
-    { "date": "12/11", "event": "英国10月GDP发布；同日美国政府临时拨款到期，未达成协议将停摆" },
-    { "date": "12/17", "event": "英国央行利率决议（UBS预计加息25基点）" }
+    {
+      "date": "12/10",
+      "event": "美国11月CPI（伦敦时间13:30），市场预期同比3.7%，与前值持平"
+    },
+    {
+      "date": "12/11",
+      "event": "英国10月GDP（伦敦时间07:00），市场预期环比增长0.1%；同日美国政府拨款到期，众议院已通过延至3月19日的临时拨款，截至9日参议院尚未表决"
+    },
+    {
+      "date": "12/16",
+      "event": "英国11月CPI（伦敦时间07:00），10月为同比3.6%"
+    },
+    {
+      "date": "12/17",
+      "event": "英国央行（伦敦时间12:00）与欧洲央行（伦敦时间13:15）同日公布利率决议，市场定价加息概率分别约为80%和88%"
+    }
   ]
 }
