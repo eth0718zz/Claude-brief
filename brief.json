@@ -1,91 +1,95 @@
 {
-  "date": "2026-12-13",
-  "weekday": "周日",
-  "updated": "2026-12-13 07:55",
-  "headline": "G20周一开幕，特朗普与习近平周二会面；OpenAI发布GPT-6.3 Astra；Gavi追加5亿美元恢复疫苗项目；英国本周CPI与议息。",
+  "date": "2026-12-14",
+  "weekday": "周一",
+  "updated": "2026-12-14 07:50",
+  "headline": "G20今日在迈阿密开幕，美方称接近贸易协议；霍尔木兹多艘油轮触雷；英央行周四料再加息，甲骨文今晚财报、Anthropic明日解禁。",
   "items": [
     {
       "tag": "国际",
-      "title": "G20周一开幕：普京缺席，特习周二晚餐",
-      "summary": "据法新社，美国主办的G20领导人峰会12月14日起在特朗普名下的多拉尔度假村举行两天；普京不出席、由外长拉夫罗夫带队，泽连斯基未获邀请，南非被排除在外、改邀波兰，另有15个非成员国受邀。据Particle汇总，特朗普与习近平定于12月15日晚以晚餐形式会面，这是两人今年第四次会晤，焦点是将于2027年1月10日到期的中美贸易休战能否延长。议程聚焦经济增长，气候与发展议题被降级；英国明年接任主席国，计划推动全球AI标准。",
-      "why": "中美休战是否延长直接关系关税、稀土出口管制和供应链；咨询或国际商务面试中被问到“明年最大的宏观风险”时，可以拿这次会晤做例子，并提一句英国接任G20主席国后的AI治理议程。",
-      "source": "Malay Mail（法新社）",
-      "url": "https://www.malaymail.com/news/world/2026/12/12/trade-energy-and-wars-five-flashpoints-ahead-of-trumps-g20-summit/246801"
+      "title": "G20今日开幕，美方称“接近贸易协议”",
+      "summary": "特朗普周日晚抵达迈阿密，G20峰会今天在其名下的多拉尔度假村开幕，34个代表团出席，议题围绕贸易与战争和平。白宫称美方已接近达成一项贸易协议，特朗普预计周二与习近平共进晚餐，并将会见意大利和法国领导人；英国首相伯纳姆、印度总理莫迪等已抵达。",
+      "why": "中美贸易休战1月10日到期，峰会结果直接影响关税、供应链和亚洲资产定价——面试被问“近期宏观风险”时可以用它举例。",
+      "source": "CBS Miami",
+      "url": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/"
     },
     {
       "tag": "国际",
-      "title": "伊朗冬季能源危机：限电、停课与美方嘲讽",
-      "summary": "半岛电视台12月12日报道，战争叠加国内供应不足，德黑兰等城市近几周出现每次约两小时的停电，官方呼吁冬季能耗减少20%。12月10日居民、商业和小工业用气达6.01亿立方米，占全国日产量的84%；寒潮下约75%的气象站录得零下低温，部分城市学校停课，政府把周三和周六也设为休息日以省电。美国财长贝森特公开嘲讽伊朗将“熄灯过冬”，伊朗外交部予以回击；伊朗总统佩泽什基安则称民众有权就停电问责他。",
-      "why": "能源短缺加上美国港口封锁和制裁，是观察伊朗国内压力和谈判筹码的窗口；分析中东局势或油价时，要把“供给侧冲击”和“民生压力”放在一起考虑。",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/12/tehran-hits-back-after-us-taunts-iran-over-energy-shortages-and-blackouts"
-    },
-    {
-      "tag": "AI",
-      "title": "GPT-6.3 Astra发布，可连续工作24小时",
-      "summary": "OpenAI于12月11日发布GPT-6.3 Astra，距GPT-6.2仅24天，后者此前遭到不少早期测试者批评。新模型原生理解音频和视频，在长视频基准LVBench上得分90.6%，单题成本约0.26美元，而上一代为89.5%、5.11美元；新的“持续模式”可在Codex和API中就一个任务连续工作最长24小时。Plus、Pro和Business用户的用量提高到3倍，API价格维持每百万输入/输出token 8/40美元不变；以上基准均为OpenAI自报。雅虎财经提到OpenAI正筹备2027年初IPO。",
-      "why": "“能力提升+单位成本骤降”正是AI替代初级分析工作的经济逻辑；求职时可以说明自己会用这类工具做长时间的数据整理和研究初稿，再把精力放在复核和判断上。",
-      "source": "VentureBeat",
-      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
-    },
-    {
-      "tag": "全球健康",
-      "title": "Gavi追加5亿美元，恢复去年被砍的疫苗项目",
-      "summary": "Gavi董事会12月11日宣布，追加3.5亿美元用于保障型疫苗项目、1亿美元用于可自主分配的国家疫苗预算、5000万美元补充应对脆弱地区突发需求的机制，部分撤回2025年因资金紧张做出的削减，恢复脑膜炎、霍乱、麻疹、乙脑和疟疾等项目。GiveWell承诺最多2.14亿美元，把疟疾疫苗支持恢复到原定水平；Gavi还为刚果（金）埃博拉疫情批准总计1亿美元的首次应对资金，是该基金史上最大一笔。登革热疫苗也被纳入支持范围。",
-      "why": "这是“援助削减→慈善资金补位”的典型案例，适合Global Health Management面试讨论筹资结构和优先级排序；可以记住“5亿美元追加、2.14亿疟疾、1亿埃博拉”三个数字。",
-      "source": "Gavi",
-      "url": "https://www.gavi.org/news/media-room/gavi-board-restores-support-critical-vaccine-programmes-deepens-investment-health"
-    },
-    {
-      "tag": "投资",
-      "title": "美元指数八周连涨，英镑欧元创年内新低",
-      "summary": "据Marc Chandler的周评，美元指数上周最高触及105.75，为2025年3月以来最高，已连续八周上涨，对十种G10货币中的九种走强。英镑跌至年内新低、略低于1.29美元，欧元兑美元12月10日下探约1.0755、同样创年内新低；日元是唯一未创新低的G10货币，美元兑日元在161.70附近受阻，日本官员进行了口头干预。周五美国两年期国债收益率回落至约4.70%的月内低点。",
-      "why": "美联储加息后美元走强、英镑走弱，会推高英国的进口成本和通胀压力；面试谈英国市场时，可以把汇率和本周英央行决议放在一起分析（仅陈述事实，不构成投资建议）。",
-      "source": "TalkMarkets（Marc Chandler）",
-      "url": "https://talkmarkets.com/article/week-ahead-ecb-boe-and-boj-to-hike-while-g20-may-give-trump-and-xi-opportunity-t"
+      "title": "霍尔木兹海峡多艘油轮触雷，胡塞袭沙特",
+      "summary": "据路透援引，伊朗称有五艘油轮在霍尔木兹海峡触碰水雷，革命卫队则称是三艘。胡塞武装宣称袭击利雅得、吉达及一条沙特关键输油管道，无人机袭扰导致沙特航班中断；据Axios，沙特防长将敦促特朗普缓和与伊朗的紧张关系。",
+      "why": "海峡航运风险会推高油价和运费，进而影响英国通胀和央行路径——理解“地缘—能源—利率”这条传导链，是金融和咨询面试的常考思路。",
+      "source": "Khaleej Times（综合路透、Axios、法新社）",
+      "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-13-2026"
     },
     {
       "tag": "经济",
-      "title": "英国数据周：周二就业、周三CPI、周四议息",
-      "summary": "Newsquawk的周历显示，英国12月15日公布就业数据（上期失业率4.6%），16日公布11月CPI，英央行11月预测整体通胀将从3.6%升至3.84%、核心从2.8%升至2.9%；17日英央行议息，市场在加息25个基点至4.25%和维持4.00%之间存在分歧；18日公布11月零售销售，预期偏弱。同周欧洲央行料加息至2.75%（存款利率），路透调查的70位经济学家全部预计日本央行18日加息至1.50%。",
-      "why": "四天内三份关键数据加一次议息，是练习“数据如何影响央行决策”的好机会；建议在周三前写下自己对CPI和英央行投票结果的判断，事后对照，作为宏观面试的实战素材。",
-      "source": "Newsquawk",
-      "url": "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+      "title": "路透：英央行周四料再加息，1月能源账单涨26%",
+      "summary": "英国基准利率目前为4%（11月九名委员一致加息25个基点），多数经济学家和投资者预期周四再加息。英国通胀现为3.6%，预计将升至目标的两倍以上，居民1月能源账单将上涨26%。凯投宏观预计利率峰值约4.25%、2027年末开始降息，野村则预计峰值4.75%。",
+      "why": "周二就业和周三CPI若低于预期可能改变决议——建议把这三天的数据和决议连起来追踪，练习写一段“数据如何影响央行决策”的分析，可直接用于面试。",
+      "source": "Reuters",
+      "url": "https://krro.com/2026/12/14/bank-of-england-set-to-raise-rates-again-to-tackle-iran-war-inflation-risks/"
     },
     {
-      "tag": "就业",
-      "title": "Implan：AI相关行业少招15.9万名年轻人",
-      "summary": "研究机构Implan基于美国人口普查局数据估算，自2022年底ChatGPT发布以来，受AI影响较大的行业少雇用了约15.9万名22–24岁的年轻人；按“每减少两个入门岗、其他行业再少一个岗位”的乘数，间接损失约8万个岗位，对年度GDP的拖累约111亿美元。受影响岗位的年薪通常在5万至7万美元。纽约联储数据显示，2026年三季度应届毕业生失业率为5.2%，比2022年12月高1.1个百分点。",
-      "why": "这项研究说明AI的冲击主要体现在“少招人”，而不是裁员；投递时要准备好证明自己能立刻产出，比如在作品集里放可复现的数据分析项目，降低雇主培训新人的成本。",
-      "source": "NewsDive（引述Implan）",
-      "url": "https://newsdive.net/2026/12/11/analysis-finds-ai-is-weakening-the-economy-by-replacing-entry-level-workers/"
+      "tag": "投资",
+      "title": "甲骨文今晚发布财报，AI融资能力受考验",
+      "summary": "甲骨文将于美东时间周一收盘后公布2027财年第二季度业绩。晨星预计其云基础设施收入同比增长约122%至90亿美元以上；公司此前表示数据中心扩建需融资200亿美元（债务和股权各一半），OpenAI已预订3000亿美元以上的OCI算力。",
+      "why": "甲骨文被视为“AI基建能否回本”的风向标；看懂它的剩余履约义务（RPO）、资本开支和自由现金流，就能讲清AI投资周期的核心争论。",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/stocks/what-watch-oracle-earnings-amid-ai-financing-worries"
     },
     {
-      "tag": "就业",
-      "title": "WEF：AI素养成雇主眼中头号核心技能",
-      "summary": "世界经济论坛《2027年未来就业报告》技能章节显示，53%的雇主把AI素养列为核心技能，居首位；“AI、自动化与数据应用”为52%，分析与系统思维为45%。82%的雇主预计2027–2032年对AI素养的需求会上升，这两项AI技能也最难招到人（各有33%的雇主这样认为）。雇主预计40%的核心技能将在五年内改变，而编程作为核心技能的提及率从17%降至13%。",
-      "why": "你的金融+经济/数据科学背景正好对上“数据应用+分析思维”的组合；在简历技能栏把“AI工具”具体写成能用AI做数据清洗、建模和结果复核，比单纯写会编程更有竞争力。",
-      "source": "World Economic Forum",
-      "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027/3-skills-outlook"
+      "tag": "投资",
+      "title": "Anthropic明日首次大额解禁，最多3.03亿股",
+      "summary": "Anthropic（股票代码ANT）将在12月15日迎来IPO后首次大规模锁定期解禁，最多3.03亿股可上市交易，并已在上周五收盘后纳入罗素指数。同周美光（周四）和耐克（周四）公布财报，商务部长卢特尼克周四就芯片出口管制出席参议院听证。",
+      "why": "解禁、指数纳入和财报是IPO后股价波动的常见驱动——面试谈“IPO后市表现”时，可以拿它说明供给冲击和被动资金流入。",
+      "source": "Investing.com",
+      "url": "https://ph.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-2750214"
+    },
+    {
+      "tag": "金融",
+      "title": "摩根大通自建AI实验室，训练市场基础模型",
+      "summary": "摩根大通上周宣布组建AI实验室，用自家交易数据训练面向市场预测的“基础模型”，数据还包括场外交易、电子订单簿历史和询价记录。新任AI负责人、前纽约大学教授Xi Chen表示，光靠多买GPU建不起全球银行业务；首席财务官10月曾说AI的收益尚未体现在季度利润中。",
+      "why": "大行正从“买AI工具”转向“用专有数据建模型”，懂金融又会数据科学的人更吃香——申请银行量化、数据或策略岗时可以强调这个组合。",
+      "source": "The Daily Upside",
+      "url": "https://www.thedailyupside.com/technology/artificial-intelligence/jpmorgan-builds-an-ai-lab-of-its-own/"
+    },
+    {
+      "tag": "AI",
+      "title": "微软呼吁国会立法，可叫停危险模型发布",
+      "summary": "微软总裁布拉德·史密斯要求国会在2027年上半年通过两党AI安全立法，内容包括政府对前沿模型强制评估、有权推迟或叫停危险模型发布，以及云服务商核实采购前沿算力的客户。他建议参照英国AI安全研究所的测试模式。",
+      "why": "美国监管可能从“放任”转向“强制测试”，英国AISI被当作样板——申请咨询、政策或风控岗位时，这是很好的“AI治理”谈资。",
+      "source": "GeekWire",
+      "url": "https://www.geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases/"
+    },
+    {
+      "tag": "全球健康",
+      "title": "ISGlobal：全球疾病监测投入将缩水三到四成",
+      "summary": "巴塞罗那全球健康研究所（ISGlobal）警告，各国对大流行防范的出资在下降，预计到2028年全球卫生监测投资将减少29%至46%。德国今年把对柏林WHO大流行与流行病情报中心的资助减半，欧盟向世界银行大流行基金提供的4.41亿欧元也被认为偏少。",
+      "why": "“资金下降—监测盲区—疫情风险”是卫生经济学的典型分析框架，可以用来准备全球健康机构或公共部门咨询的案例面试。",
+      "source": "Wisevoter（综合Euractiv）",
+      "url": "https://wisevoter.com/world/2026/12/10/health-funding-cuts-weaken-infection-detection"
+    },
+    {
+      "tag": "全球健康",
+      "title": "AI推动医疗从研发转向早筛：阿斯利康研发时间近减半",
+      "summary": "在迪拜GITEX的LivX大会上，阿斯利康表示其全球研发团队有600多名数据科学家和AI专家，药物发现时间几乎缩短一半。剑桥与M42合作的MILTON模型希望用简单的化验指标提前10到15年预测心血管疾病；土耳其的QAI工具已验证多达500万张胸片，其中8%至10%被标记为疑似早期肺癌。",
+      "why": "药企大规模招数据科学家，“AI+公共卫生”交叉岗位正在增加——你的全球健康和数据科学背景正好对口，可以关注药企的HEOR和真实世界数据岗位。",
+      "source": "The Nation（阿纳多卢通讯社）",
+      "url": "https://www.nation.com.pk/12-Dec-2026/ai-accelerates-healthcare-shift-drug-discovery-early-diagnosis"
     }
   ],
-  "action": "花60–90分钟做一个可以放进作品集的小分析：从ONS网站下载英国16–24岁失业率和职位空缺的时间序列，用Python画出2022年以来的趋势图，再写三句结论，对照Implan“AI相关行业少招年轻人而非裁员”的发现。周二（12/15）英国就业数据公布后更新一次图表，就有了一个“紧跟最新数据”的面试谈资。",
+  "action": "用1小时写一页“央行超级周”笔记：列出周二英国就业、周三CPI、周四英央行决议的预期值（参考今日路透数据），并写三句话说明霍尔木兹油价风险如何影响加息判断；周四决议后再对照修改，作为面试中的宏观分析案例。",
   "watch": [
     {
-      "date": "12/14",
-      "event": "G20领导人峰会在迈阿密多拉尔开幕（12/14–12/15），特朗普与习近平预计12/15晚会面，讨论延长将于1月10日到期的中美贸易休战"
-    },
-    {
       "date": "12/15",
-      "event": "英国就业数据（07:00），上期失业率4.6%；同日公布美国11月PPI和中国11月经济活动数据"
+      "event": "英国就业数据发布；Anthropic首批最多3.03亿股解禁；G20期间特朗普与习近平预计周二共进晚餐"
     },
     {
       "date": "12/16",
-      "event": "英国11月CPI（07:00），英央行此前预测整体通胀升至3.84%；美国11月零售销售同日公布"
+      "event": "英国11月CPI，市场预计通胀加速至3.9%左右"
     },
     {
       "date": "12/17",
-      "event": "英国央行和欧洲央行同日议息，英央行在加息至4.25%与维持4.00%之间存在分歧；日本央行12/18议息，料加息至1.50%"
+      "event": "英国央行和欧洲央行议息，均预期加息25个基点；美光、耐克盘后财报；卢特尼克就出口管制出席参议院听证"
     }
   ]
 }
