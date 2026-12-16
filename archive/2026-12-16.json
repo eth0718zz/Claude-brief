@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-16",
+  "weekday": "周三",
+  "updated": "2026-12-16 07:55",
+  "headline": "英国11月CPI意外持稳3.6%，明日英央行加息悬念加大；美股重挫、英伟达跌至2025年5月来低点；OpenAI推出Skydive。",
+  "items": [
+    {
+      "tag": "经济",
+      "title": "英国11月通胀意外持稳在3.6%",
+      "summary": "ONS今早公布，11月CPI同比3.6%，与10月持平，低于市场预期的3.7%；核心CPI 2.8%、服务业通胀3.7%，均与上月相同。汽车燃料价格环比下跌3.7%，为两年多来最大跌幅，但食品通胀自3月以来首次回升；CPI环比下降0.3%。",
+      "why": "通胀没有继续上冲，削弱了“必须马上加息”的理由——面试谈英国利率时可以拆开讲：能源拉低整体数据，但食品和服务业通胀仍然黏性很强。",
+      "source": "PA Media（Yahoo News UK转载）",
+      "url": "https://uk.news.yahoo.com/inflation-unexpectedly-holds-3-6-071512972.html"
+    },
+    {
+      "tag": "经济",
+      "title": "“超级周四”：英央行与欧央行或同日加息",
+      "summary": "英央行12月17日议息，衍生品市场此前计入约86%概率把利率从4.00%加到4.25%；但路透12月8–10日调查中，56位经济学家有30位预计维持不变，ING认为行长贝利可能是关键摇摆票。同一天欧央行预计将存款利率上调至2.75%。",
+      "why": "市场定价与经济学家预测明显分歧，今天CPI又低于预期——明天的结果和投票比例本身就是一道现成的“预期差”面试题，值得提前写下自己的判断。",
+      "source": "Morningstar UK",
+      "url": "https://global.morningstar.com/en-gb/economy/will-bank-england-raise-interest-rates-425-this-week"
+    },
+    {
+      "tag": "投资",
+      "title": "核心PPI超预期，道指周二跌786点",
+      "summary": "周二美股收盘：道指跌786点（-1.62%）至47,713.51，标普500跌1.30%，纳指跌0.87%；英伟达跌3.59%至119.18美元，为2025年5月以来最低收盘。11月核心PPI环比升0.4%，高于预期的0.2%；VIX升至约25，比特币跌约2.2%至4.5万美元附近，市场对美联储1月再加息的定价约为83%。",
+      "why": "“通胀数据→加息预期→高估值科技股承压”是最典型的传导链——可以用这一天的数据练习在面试中30秒讲清一次市场下跌的原因。",
+      "source": "HDFC SKY",
+      "url": "https://hdfcsky.com/news/dow-jones-falls-786-points-as-nvidia-slumps-and-wholesale-inflation-pressures-us-markets-dec-16-2026"
+    },
+    {
+      "tag": "投资",
+      "title": "美债10年期收益率4.84%，金价回落",
+      "summary": "据AP和路透数据，美国10年期国债收益率周二为4.84%，美元指数约105.8。隔夜布伦特原油升约1%至每桶84美元、WTI约76.7美元；现货金价跌0.6%至每盎司约3,682美元。美联储已于12月9日把利率区间上调至4.00%–4.25%。",
+      "why": "收益率接近5%、美元走强、金价承压，三者放在一起看比单看股市更能说明“紧缩交易”——适合作为资管或宏观岗位面试中跨资产分析的例子。",
+      "source": "STL.News（援引AP、路透）",
+      "url": "https://www.stl.news/stock-market-today-update-december-16-2026-1230-am-et/"
+    },
+    {
+      "tag": "金融",
+      "title": "华尔街初级岗位人数已比2022年少4.7%",
+      "summary": "《Global Finance》汇总称，Revelio Labs数据显示美国银行业初级员工人数比2022年10月低4.7%，而高级岗位仍在增长。摩根大通戴蒙表示会多招AI专才、在部分类别少招银行家，美银和花旗CEO也都预期自动化将减少或重塑岗位；有学者提醒这可能造成未来人才断层。",
+      "why": "入门岗收缩的方向已经明确——准备申请材料时，把“能用AI工具提高分析产出”写成具体案例，同时关注银行新设的AI、数据和风险类入门岗位。",
+      "source": "Global Finance",
+      "url": "https://gfmag.com/capital-raising-corporate-finance/banks-weigh-staff-cuts-as-ai-reshapes-hiring/"
+    },
+    {
+      "tag": "AI",
+      "title": "OpenAI推出Skydive，用语音操控Mac",
+      "summary": "OpenAI 12月14日起推出Skydive，让ChatGPT桌面版根据语音或文字指令直接操作Mac上的应用、编辑文档。公司内部测试称其比原有电脑操控功能快17–26倍，单个桌面任务从约11分钟缩短到约2分钟（未经独立验证）。目前面向英国、欧洲经济区和瑞士以外的Pro用户及全球Business Premium用户。",
+      "why": "“AI代理直接操作电脑”会最先冲击做表、整理资料这类初级分析工作——英国个人Pro用户暂时用不了，但值得关注它对咨询和金融后台流程的影响，可作为面试中谈AI对行业影响的新例子。",
+      "source": "Tech Startups",
+      "url": "https://techstartups.com/2026/12/14/openai-launches-skydive-letting-users-control-their-computers-with-voice-commands-via-chatgpt/"
+    },
+    {
+      "tag": "全球健康",
+      "title": "刚果（金）埃博拉确诊近1.3万例",
+      "summary": "ECDC 12月10日通报，刚果（金）本次本迪布焦型埃博拉疫情已确诊12,956例、相关死亡6,445例，波及8个省；乌干达20例、肯尼亚9例，ECDC认为实际规模可能更大。WHO免疫战略咨询专家组（SAGE）12月15日召开特别会议，评估现有Ervebo疫苗对该毒株的交叉保护证据。",
+      "why": "“能否在疫情中使用一款并非针对该毒株研发的疫苗”涉及证据、伦理和成本的权衡——这是Global Health Management课程里卫生技术评估的现实案例，可用于面试或论文选题。",
+      "source": "ECDC",
+      "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-10"
+    },
+    {
+      "tag": "全球健康",
+      "title": "WHO启动HorizonX，常态化演练防疫准备",
+      "summary": "WHO 12月15日介绍其新项目HorizonX：把各国和地区已有的卫生应急模拟演练纳入统一的治理标准和数字平台。2027年将先开展一系列由WHO主导的演练，包括模拟全球流感大流行，2028年再举行大规模多国联合演练；英国卫生安全局等机构参与。",
+      "why": "“备灾演练+纠正措施追踪”是卫生系统咨询的典型项目形态——申请WHO、UKHSA或健康咨询岗位时，可以把它作为你理解应急准备工作的例子。",
+      "source": "WHO",
+      "url": "https://www.who.int/news/item/15-12-2026-who-launches-horizonx-to-test-health-emergency-preparedness-before-the-next-crisis-strikes"
+    },
+    {
+      "tag": "国际",
+      "title": "基辅遭导弹袭击，俄乌启动最大规模换俘",
+      "summary": "周二晚俄罗斯导弹袭击基辅，造成至少7人死亡、10人受伤。同日俄乌在白俄罗斯完成首阶段换俘，双方各交换500人，目标为各1,702人；泽连斯基对路透表示，若能结束战争，他愿意让位。",
+      "why": "停火期临近、换俘推进与空袭并存，说明和谈仍不稳定——理解这一点有助于判断欧洲能源价格和国防股的风险溢价。",
+      "source": "Foreign Exchanges（援引路透、France 24）",
+      "url": "https://www.foreignexchanges.news/p/world-roundup-december-15-2026"
+    },
+    {
+      "tag": "国际",
+      "title": "G20期间美国宣布与印度、越南初步贸易协议",
+      "summary": "特朗普在G20峰会期间宣布与印度和越南达成初步贸易协议，称对印协议价值5,000亿美元，莫迪称之为“非常强的协议”。同期特朗普还表示土耳其已“完全”符合购买F-35的条件，前提是国务卿向国会证明土方不再拥有S-400系统。",
+      "why": "供应链从中国向印度、越南转移是国际商业管理的核心议题——面试被问“贸易格局”时，可以用这两份协议说明“友岸外包”的进展，但要强调细则尚未公布。",
+      "source": "Just Security（援引《纽约时报》、路透）",
+      "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"
+    }
+  ],
+  "action": "花45分钟写一页“英国利率观点”：用今天的CPI（3.6%、低于预期）、市场约86%的加息定价和路透调查中多数经济学家预期维持这三组数字，写下你对明天英央行决议和投票比例的预测及理由；明天对照结果复盘，整理成面试中“pitch a macro view”的素材。",
+  "watch": [
+    {
+      "date": "12/17",
+      "event": "英国央行议息：市场倾向加息至4.25%，路透调查多数经济学家预期维持4.00%"
+    },
+    {
+      "date": "12/17",
+      "event": "欧洲央行议息：市场预期存款利率上调至2.75%"
+    },
+    {
+      "date": "12/24",
+      "event": "俄方宣布的圣诞停火开始（至12/26）"
+    }
+  ]
+}
