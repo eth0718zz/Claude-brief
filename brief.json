@@ -1,103 +1,107 @@
 {
-  "date": "2026-12-16",
-  "weekday": "周三",
-  "updated": "2026-12-16 07:55",
-  "headline": "英国11月CPI意外持稳3.6%，明日英央行加息悬念加大；美股重挫、英伟达跌至2025年5月来低点；OpenAI推出Skydive。",
+  "date": "2026-12-17",
+  "weekday": "周四",
+  "updated": "2026-12-17 07:55",
+  "headline": "英欧央行今日或同步加息；伊朗袭船推高油价、美股芯片股大涨；OpenAI基金会拨2亿美元攻关结核病与新生儿死亡。",
   "items": [
     {
       "tag": "经济",
-      "title": "英国11月通胀意外持稳在3.6%",
-      "summary": "ONS今早公布，11月CPI同比3.6%，与10月持平，低于市场预期的3.7%；核心CPI 2.8%、服务业通胀3.7%，均与上月相同。汽车燃料价格环比下跌3.7%，为两年多来最大跌幅，但食品通胀自3月以来首次回升；CPI环比下降0.3%。",
-      "why": "通胀没有继续上冲，削弱了“必须马上加息”的理由——面试谈英国利率时可以拆开讲：能源拉低整体数据，但食品和服务业通胀仍然黏性很强。",
-      "source": "PA Media（Yahoo News UK转载）",
-      "url": "https://uk.news.yahoo.com/inflation-unexpectedly-holds-3-6-071512972.html"
+      "title": "英央行12点、欧央行13:15公布决议",
+      "summary": "英央行今天伦敦时间12:00公布决议，期货定价约72%概率从4.00%加息到4.25%；高盛和德银都预计以5比4的微弱多数通过，Breeden、Ramsden、Dhingra和Taylor可能投票维持。欧央行13:15公布，衍生品计入约99%概率把存款利率从2.50%上调到2.75%，路透调查的73位经济学家全部预期加息；这是拉加德卸任前倒数第二次会议，继任者Hernández de Cos将于2月接任。",
+      "why": "今天下午可以对照结果检验昨天写的利率观点：重点看英央行的投票比例和对2027年的指引——高盛预计全年按兵不动，德银预计二季度再加一次，分歧本身就是面试谈“利率路径”的好素材。",
+      "source": "Yahoo Finance（Investing.com）/ Morningstar",
+      "url": "https://finance.yahoo.com/economy/policy/articles/boe-preview-economists-expect-december-082524481.html"
     },
     {
-      "tag": "经济",
-      "title": "“超级周四”：英央行与欧央行或同日加息",
-      "summary": "英央行12月17日议息，衍生品市场此前计入约86%概率把利率从4.00%加到4.25%；但路透12月8–10日调查中，56位经济学家有30位预计维持不变，ING认为行长贝利可能是关键摇摆票。同一天欧央行预计将存款利率上调至2.75%。",
-      "why": "市场定价与经济学家预测明显分歧，今天CPI又低于预期——明天的结果和投票比例本身就是一道现成的“预期差”面试题，值得提前写下自己的判断。",
-      "source": "Morningstar UK",
-      "url": "https://global.morningstar.com/en-gb/economy/will-bank-england-raise-interest-rates-425-this-week"
+      "tag": "就业",
+      "title": "英国失业率降至4.7%，薪资增速放缓",
+      "summary": "ONS 12月15日数据：8–10月失业率4.7%，环比下降0.3个百分点；常规薪资同比增3.4%（前值3.6%），含奖金的总薪资增3.3%，为2020年以来最低，扣除通胀后实际薪资小幅负增长。9–11月职位空缺70.4万个，同比减少3.7%；ONS还提示，HMRC数据口径变化可能使今年薪资增速被低估约0.2个百分点。",
+      "why": "职位空缺仍在减少，说明英国招聘市场偏冷——投递时优先选择持续招聘的雇主，并把下一次数据发布（2027年1月19日）记进日历。",
+      "source": "FE News（转载ONS公报）",
+      "url": "https://www.fenews.co.uk/fe-voices/ons-labour-market-december-2026-pay-growth-slows-to-3-4-as-ons-flags-earnings-data-issue/"
     },
     {
-      "tag": "投资",
-      "title": "核心PPI超预期，道指周二跌786点",
-      "summary": "周二美股收盘：道指跌786点（-1.62%）至47,713.51，标普500跌1.30%，纳指跌0.87%；英伟达跌3.59%至119.18美元，为2025年5月以来最低收盘。11月核心PPI环比升0.4%，高于预期的0.2%；VIX升至约25，比特币跌约2.2%至4.5万美元附近，市场对美联储1月再加息的定价约为83%。",
-      "why": "“通胀数据→加息预期→高估值科技股承压”是最典型的传导链——可以用这一天的数据练习在面试中30秒讲清一次市场下跌的原因。",
-      "source": "HDFC SKY",
-      "url": "https://hdfcsky.com/news/dow-jones-falls-786-points-as-nvidia-slumps-and-wholesale-inflation-pressures-us-markets-dec-16-2026"
-    },
-    {
-      "tag": "投资",
-      "title": "美债10年期收益率4.84%，金价回落",
-      "summary": "据AP和路透数据，美国10年期国债收益率周二为4.84%，美元指数约105.8。隔夜布伦特原油升约1%至每桶84美元、WTI约76.7美元；现货金价跌0.6%至每盎司约3,682美元。美联储已于12月9日把利率区间上调至4.00%–4.25%。",
-      "why": "收益率接近5%、美元走强、金价承压，三者放在一起看比单看股市更能说明“紧缩交易”——适合作为资管或宏观岗位面试中跨资产分析的例子。",
-      "source": "STL.News（援引AP、路透）",
-      "url": "https://www.stl.news/stock-market-today-update-december-16-2026-1230-am-et/"
+      "tag": "就业",
+      "title": "研究：AI代写求职信让入门岗更难进",
+      "summary": "Whitney Zhang与Arjun Ramani的新工作论文（尚未同行评审）利用数百万份LinkedIn资料修改记录和约1万家公司的Glassdoor面试报告发现，约三分之二求职者用AI辅助求职，申请材料的“信号”价值下降。企业因此更依赖内推和猎头、加长面试流程，作者估计这一机制能解释入门岗招聘相对下滑的约20%。",
+      "why": "如果申请材料越来越难区分高下，内推和面试表现的权重就会上升——海投之外，应把更多时间花在校友联系和案例面试练习上。",
+      "source": "explainx.ai（论文解读）",
+      "url": "https://explainx.ai/blog/ai-job-applications-signal-erosion-entry-level-hiring-zhang-ramani-december-2026"
     },
     {
       "tag": "金融",
-      "title": "华尔街初级岗位人数已比2022年少4.7%",
-      "summary": "《Global Finance》汇总称，Revelio Labs数据显示美国银行业初级员工人数比2022年10月低4.7%，而高级岗位仍在增长。摩根大通戴蒙表示会多招AI专才、在部分类别少招银行家，美银和花旗CEO也都预期自动化将减少或重塑岗位；有学者提醒这可能造成未来人才断层。",
-      "why": "入门岗收缩的方向已经明确——准备申请材料时，把“能用AI工具提高分析产出”写成具体案例，同时关注银行新设的AI、数据和风险类入门岗位。",
-      "source": "Global Finance",
-      "url": "https://gfmag.com/capital-raising-corporate-finance/banks-weigh-staff-cuts-as-ai-reshapes-hiring/"
+      "title": "高盛拟将初级投行招聘削减至少10%",
+      "summary": "彭博12月11日报道，高盛管理层讨论把投行部门每年的初级招聘至少削减10%，方式包括减少从同业挖人和压缩2028年暑期实习名额，主要涉及并购顾问和融资团队，交易员不在其列。理由是AI工具提升了前台人员的效率；高盛发言人表示，暑期分析师项目仍将是公司主要的人才来源。",
+      "why": "2028年暑期实习名额可能收紧，说明顶级投行的入门岗竞争还会加剧——可以同时考虑风险、数据、AI相关的新岗位，以及中型投行和精品投行。",
+      "source": "Bloomberg（Yahoo Finance UK转载）",
+      "url": "https://uk.finance.yahoo.com/news/goldman-eyes-junior-banker-hiring-124506456.html"
+    },
+    {
+      "tag": "金融",
+      "title": "美联储鲍曼警告AI数据中心融资风险",
+      "summary": "美联储负责监管的副主席鲍曼12月16日在纽约讲话称，数据中心越来越依赖表外负债、“循环交易”（供应商出资给客户再由客户采购其产品）和复杂结构融资，使贷款方难以判断最终由谁承担风险。她描述的压力情景是：一旦投资者认为回报覆盖不了成本，股价可能大幅修正、信贷收紧；风险敞口分布在大型银行、寿险、养老金和私募信贷，但她认为多数机构资本充足。",
+      "why": "“AI投资热潮的融资结构风险”正成为监管关注重点——面试被问到AI泡沫或私募信贷时，可以用循环融资和表外负债这两个具体机制来回答。",
+      "source": "Trend & Ticker",
+      "url": "https://trendandticker.com/news/markets/capital-markets/2026-12-16/fed-bowman-ai-data-center-financing-risk"
+    },
+    {
+      "tag": "投资",
+      "title": "芯片股领涨，美股结束连跌",
+      "summary": "周三美股反弹：标普500涨1.17%至6,974.08点，纳指涨1.48%至23,448.50点，道指涨0.43%，结束五连跌。费城半导体指数涨约6%，AMD涨超9%，美光宣布与苹果达成85亿美元合作后涨近8%。另一方面，美国10年期国债收益率约4.94%，美元指数升至21个月高点；比特币约4.5万美元，加密“恐惧与贪婪指数”仅为8。",
+      "why": "股市反弹的同时收益率和美元仍在走高，说明市场仍在消化“更多加息”的预期——可用来练习区分板块轮动和整体风险偏好的变化。",
+      "source": "IC Markets / KuCoin / NordFX",
+      "url": "https://www.icmarkets.com.au/blog/us-stock-futures-edge-higher-after-tech-rebound-17th-december-2026-ic-markets/"
+    },
+    {
+      "tag": "国际",
+      "title": "伊朗四天袭击至少9艘船，油价跳涨",
+      "summary": "据英国《金融时报》，12月13–16日霍尔木兹海峡及附近海域至少9艘船只遭袭，16日当天又有两艘油轮在海峡和阿联酋富查伊拉外海被无人机击中；伊朗革命卫队称海峡内四艘油轮起火。分析人士认为，这与中东原油出口接近战前水平有关，伊朗意在保住与美国停火谈判中的筹码。布伦特原油16日收涨3.6%至每桶86.18美元，WTI涨约3%至78.34美元。",
+      "why": "航运中断推高油价，会让通胀和加息压力更难缓解——今天英欧央行决议时，可以留意油价是否被列为通胀上行风险。",
+      "source": "Seoul Economic Daily（援引FT、路透）",
+      "url": "https://en.sedaily.com/world/2026/12/17/iran-steps-up-hormuz-attacks-hitting-at-least-9-ships-in"
+    },
+    {
+      "tag": "国际",
+      "title": "美特使抵白俄罗斯，俄称与美找到共识",
+      "summary": "美国特使威特科夫和库什纳12月16日抵达白俄罗斯，当天俄乌预计继续换俘，总数将超过3,000人。俄外长拉夫罗夫此前在海湖庄园与万斯、鲁比奥会面后表示，俄美已找到一些共同点。同时，联合国调查委员会12月15日报告指出，俄方强迫占领区数十万乌克兰儿童接受俄罗斯教育体系，构成违反国际法的行为。",
+      "why": "美俄接触升温而欧洲立场仍不确定，这会影响欧洲国防、能源和重建相关资产的预期——国际商业管理面试中可以把它作为“地缘政治风险定价”的例子。",
+      "source": "Just Security（援引路透、BBC、OHCHR）",
+      "url": "https://www.justsecurity.org/179053/early-edition-december-16-2026/"
+    },
+    {
+      "tag": "全球健康",
+      "title": "OpenAI基金会首批2亿美元投向结核和新生儿",
+      "summary": "控股OpenAI的非营利机构OpenAI基金会12月16日宣布向美、英、南非研究者拨款2亿美元，聚焦中低收入国家的高负担疾病。最大一笔7,720万美元给开普敦大学研发结核病疫苗（包括AI设计的候选疫苗）；3,740万美元给美国西北大学开发识别高风险新生儿的AI预警系统；英国非营利组织Simprints获1,860万美元，在加纳、埃塞俄比亚等四国用低价手机采集儿童生长数据。",
+      "why": "科技基金会正在成为全球健康的新资金来源——申请全球健康岗位时，可以用它讨论“AI工具如何在低资源环境落地、数据如何开放共享”，Simprints也是值得关注的英国雇主。",
+      "source": "Reuters（WTBX转载）",
+      "url": "https://wtbx.com/2026/12/16/openai-foundation-commits-200-million-in-grants-to-fight-tb-newborn-deaths/"
     },
     {
       "tag": "AI",
-      "title": "OpenAI推出Skydive，用语音操控Mac",
-      "summary": "OpenAI 12月14日起推出Skydive，让ChatGPT桌面版根据语音或文字指令直接操作Mac上的应用、编辑文档。公司内部测试称其比原有电脑操控功能快17–26倍，单个桌面任务从约11分钟缩短到约2分钟（未经独立验证）。目前面向英国、欧洲经济区和瑞士以外的Pro用户及全球Business Premium用户。",
-      "why": "“AI代理直接操作电脑”会最先冲击做表、整理资料这类初级分析工作——英国个人Pro用户暂时用不了，但值得关注它对咨询和金融后台流程的影响，可作为面试中谈AI对行业影响的新例子。",
-      "source": "Tech Startups",
-      "url": "https://techstartups.com/2026/12/14/openai-launches-skydive-letting-users-control-their-computers-with-voice-commands-via-chatgpt/"
-    },
-    {
-      "tag": "全球健康",
-      "title": "刚果（金）埃博拉确诊近1.3万例",
-      "summary": "ECDC 12月10日通报，刚果（金）本次本迪布焦型埃博拉疫情已确诊12,956例、相关死亡6,445例，波及8个省；乌干达20例、肯尼亚9例，ECDC认为实际规模可能更大。WHO免疫战略咨询专家组（SAGE）12月15日召开特别会议，评估现有Ervebo疫苗对该毒株的交叉保护证据。",
-      "why": "“能否在疫情中使用一款并非针对该毒株研发的疫苗”涉及证据、伦理和成本的权衡——这是Global Health Management课程里卫生技术评估的现实案例，可用于面试或论文选题。",
-      "source": "ECDC",
-      "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-10"
-    },
-    {
-      "tag": "全球健康",
-      "title": "WHO启动HorizonX，常态化演练防疫准备",
-      "summary": "WHO 12月15日介绍其新项目HorizonX：把各国和地区已有的卫生应急模拟演练纳入统一的治理标准和数字平台。2027年将先开展一系列由WHO主导的演练，包括模拟全球流感大流行，2028年再举行大规模多国联合演练；英国卫生安全局等机构参与。",
-      "why": "“备灾演练+纠正措施追踪”是卫生系统咨询的典型项目形态——申请WHO、UKHSA或健康咨询岗位时，可以把它作为你理解应急准备工作的例子。",
-      "source": "WHO",
-      "url": "https://www.who.int/news/item/15-12-2026-who-launches-horizonx-to-test-health-emergency-preparedness-before-the-next-crisis-strikes"
-    },
-    {
-      "tag": "国际",
-      "title": "基辅遭导弹袭击，俄乌启动最大规模换俘",
-      "summary": "周二晚俄罗斯导弹袭击基辅，造成至少7人死亡、10人受伤。同日俄乌在白俄罗斯完成首阶段换俘，双方各交换500人，目标为各1,702人；泽连斯基对路透表示，若能结束战争，他愿意让位。",
-      "why": "停火期临近、换俘推进与空袭并存，说明和谈仍不稳定——理解这一点有助于判断欧洲能源价格和国防股的风险溢价。",
-      "source": "Foreign Exchanges（援引路透、France 24）",
-      "url": "https://www.foreignexchanges.news/p/world-roundup-december-15-2026"
-    },
-    {
-      "tag": "国际",
-      "title": "G20期间美国宣布与印度、越南初步贸易协议",
-      "summary": "特朗普在G20峰会期间宣布与印度和越南达成初步贸易协议，称对印协议价值5,000亿美元，莫迪称之为“非常强的协议”。同期特朗普还表示土耳其已“完全”符合购买F-35的条件，前提是国务卿向国会证明土方不再拥有S-400系统。",
-      "why": "供应链从中国向印度、越南转移是国际商业管理的核心议题——面试被问“贸易格局”时，可以用这两份协议说明“友岸外包”的进展，但要强调细则尚未公布。",
-      "source": "Just Security（援引《纽约时报》、路透）",
-      "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"
+      "title": "谷歌发布Gemini Decision 2，AI圈并购不断",
+      "summary": "据AI新闻汇总，谷歌12月16日推出多模态决策模型Gemini Decision 2，在Artificial Analysis决策指数上得79分，输入价格为每百万token 0.10美元。同日Replit宣布收购AI编程工具Cline，是其第四笔也是规模最大的一笔收购；破产法院批准以约2,470万美元出售Character.AI的应用和聊天机器人业务，未选择4,000万美元的竞购报价。",
+      "why": "模型越来越便宜、应用层加速整合——做行业分析或咨询案例时，可以用“模型成本下降→应用公司并购整合”来说明AI产业链的利润正在向哪里转移。",
+      "source": "AI News Digest（汇总MarkTechPost、Unite.AI）",
+      "url": "https://aienews.org/digest/2026-12-17/"
     }
   ],
-  "action": "花45分钟写一页“英国利率观点”：用今天的CPI（3.6%、低于预期）、市场约86%的加息定价和路透调查中多数经济学家预期维持这三组数字，写下你对明天英央行决议和投票比例的预测及理由；明天对照结果复盘，整理成面试中“pitch a macro view”的素材。",
+  "action": "花1小时做“内推优先”练习：根据今天关于AI削弱求职材料信号的研究，在LinkedIn上找出5位在目标机构（投行风险/数据岗、咨询、全球健康组织如Simprints）工作的校友，给其中2位发送个性化消息，各引用一条今天的新闻（如高盛缩招或OpenAI基金会的结核病拨款）作为开场话题，请求15分钟交流。",
   "watch": [
     {
       "date": "12/17",
-      "event": "英国央行议息：市场倾向加息至4.25%，路透调查多数经济学家预期维持4.00%"
+      "event": "英国央行12:00（伦敦时间）公布决议，市场预期加息至4.25%，看投票比例"
     },
     {
       "date": "12/17",
-      "event": "欧洲央行议息：市场预期存款利率上调至2.75%"
+      "event": "欧洲央行13:15公布决议，预期存款利率升至2.75%，同时发布新一轮经济预测"
     },
     {
-      "date": "12/24",
-      "event": "俄方宣布的圣诞停火开始（至12/26）"
+      "date": "12/18",
+      "event": "日本央行议息，市场预期加息至1.5%；美光公布财报"
+    },
+    {
+      "date": "12/18",
+      "event": "韩国总统李在明与特朗普在海湖庄园举行峰会"
     }
   ]
 }
